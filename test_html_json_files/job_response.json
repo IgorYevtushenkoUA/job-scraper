@@ -1,0 +1,1741 @@
+{
+    "pageProps": {
+        "network": {
+            "id": "89",
+            "description": "",
+            "domain": "techstars.com",
+            "employerOnboardingSuccessText": "At Techstars we **#givefirst**. We aim to make the network stronger by welcoming professionals that we trust and believe in.\r\n\r\nAs a founder, you are able to search through these premium referrals for candidates who match your hiring needs, and request introductions to them directly through the platform. And as a member of the Techstars Talent Network, we encourage you to keep the #givefirst ethos alive by not only using this platform for hiring, but also by inviting professionals who you strongly believe would add value to the network.\r\n\r\nTell us who other Founders should know and invite someone who is standout by clicking *Invite* on the *Search Members* screen.\r\n",
+            "features": [
+                "job_board",
+                "connect_premium",
+                "advanced_design",
+                "claim_organization_profile"
+            ],
+            "heroColorMask": "rgba(27,36,50,0.7)",
+            "label": "techstars",
+            "legal": {
+                "link": "https://www.techstars.com/terms-of-use/",
+                "name": "Techstars Central LLC",
+                "email": "legal@techstars.com",
+                "address": "1050 Walnut Street, Suite 202\r\n\r\nBoulder, CO 80302",
+                "ccpaCompliant": false,
+                "ccpaPolicyUrl": "",
+                "dataPrivacyRegulatoryBody": "",
+                "dataPrivacyRegulatoryNumber": ""
+            },
+            "logoUrl": "https://cdn.getro.com/companies/21d1bd6c-49e3-5d81-a799-5af7da862936-1717081322",
+            "mainImageUrl": "https://cdn.getro.com/collections/21d1bd6c-49e3-5d81-a799-5af7da862936-1717081323",
+            "metaFaviconUrl": "https://cdn.filepicker.io/api/file/RGgM6z6SRGrat5asmWU6",
+            "metaTitle": "Techstars | The world’s most active pre-seed investor",
+            "metaDescription": "Raise startup funding and gain critical insight to help launch your business through the startup accelerator and development program at Techstars.",
+            "metaTwitterUsername": "techstars",
+            "metaImageUrl": "https://cdn.filepicker.io/api/file/pbBuSOEDR5KqBezjOnC6",
+            "name": "Techstars",
+            "tabsOrder": "jobs, companies, talent_network",
+            "tagline": "",
+            "slug": "techstars",
+            "subtitle": "",
+            "url": "jobs.techstars.com",
+            "tnSettings": {
+                "tnCtaTitleText": "Leverage our network to build your career.",
+                "tnCtaButtonText": "Get Discovered",
+                "tnCtaDescriptionText": null,
+                "tnV2TabIntroductionTitle": null,
+                "tnV2TabIntroductionText": null,
+                "tnV2SuccessMessageTitle": null,
+                "tnV2SuccessMessageText": null,
+                "tnTabIntroductionText": "As our companies grow, they look to us to help them find the best talent.\r\n\r\nSignal that you'd be interested in working with a Techstars company to help us put the right opportunities at great companies on your radar. The choice to pursue a new career move is then up to you.",
+                "tnSignUpWelcomeText": "#### Hello,\r\nIn 6 quick steps, tell us about the type of opportunity you'd be interested in next. We'll use this information to help connect you to relevant opportunities in the Techstars network as they come up. You can always update this information later.",
+                "tnHidden": false,
+                "tnSignUpWelcomeTitle": null,
+                "tnSendWelcomeEmail": true,
+                "showJoinTnBlockToJobApplicants": false,
+                "askJobAlertSubscribersToJoinTn": true,
+                "askJbVisitorsToJoinTnBeforeLeavingToJobSource": true,
+                "requireJbVisitorsToJoinTnBeforeLeavingToJobSource": false
+            },
+            "previewUrl": "",
+            "jobBoardFilters": {
+                "stageFilter": true,
+                "locationFilter": true,
+                "seniorityFilter": true,
+                "companySizeFilter": true,
+                "compensationFilter": true,
+                "jobFunctionFilter": true,
+                "industryTagsFilter": true
+            },
+            "basePath": "",
+            "externalPrivacyPolicyUrl": "",
+            "kind": "ecosystem",
+            "kindSetupAt": "2025-04-24T19:21:04.557Z",
+            "connect": {
+                "hasAccess": true,
+                "hasPremium": true
+            },
+            "segment": null,
+            "loaded": true,
+            "hasAdvancedDesign": true,
+            "isV2Onboarding": false,
+            "hasMolEarlyAccess": false,
+            "scripts": [
+                {
+                    "id": 477,
+                    "name": "Google Tag Header",
+                    "body": "<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\nnew Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\nj=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n})(window,document,'script','dataLayer','GTM-5WWFW9P');</script>\n",
+                    "owner": "",
+                    "serviceName": "Google Tag Header",
+                    "header": true,
+                    "scriptCookies": []
+                },
+                {
+                    "id": 478,
+                    "name": "Google Tag Body",
+                    "body": "<noscript><iframe src='https://www.googletagmanager.com/ns.html?id=GTM-5WWFW9P'\nheight='0' width='0' style='display:none;visibility:hidden'></iframe></noscript>",
+                    "owner": "",
+                    "serviceName": "Google Tag Body",
+                    "header": false,
+                    "scriptCookies": []
+                }
+            ],
+            "advancedDesign": {
+                "theme": {
+                    "colors": {
+                        "customPrimary": "#39C463",
+                        "customAccent": "#FFFFFF",
+                        "loader": "#39C463",
+                        "navigationBar": "#39C463"
+                    },
+                    "buttons": {
+                        "heroCta": {
+                            "color": "#FFFFFF",
+                            "bg": "#39C463",
+                            "borderColor": "transparent",
+                            ":hover": {
+                                "color": "#FFFFFF",
+                                "bg": "#46C96D",
+                                "borderColor": "transparent"
+                            }
+                        },
+                        "primary": {
+                            "color": "#FFFFFF",
+                            "bg": "#39C463",
+                            "borderColor": "transparent",
+                            ":hover": {
+                                "color": "#FFFFFF",
+                                "bg": "#46C96D",
+                                "borderColor": "transparent"
+                            }
+                        },
+                        "accent": {
+                            "color": "#39C463",
+                            "bg": "transparent",
+                            "borderColor": "#39C463",
+                            ":hover": {
+                                "color": "#46C96D",
+                                "bg": "#EDEDED",
+                                "borderColor": "#46C96D"
+                            }
+                        },
+                        "anchorLink": {
+                            "color": "#39C463",
+                            ":hover": {
+                                "textDecoration": "underline"
+                            }
+                        }
+                    },
+                    "fonts": {
+                        "body": "-apple-system,BlinkMacSystemFont,'Segoe UI','Roboto','Oxygen','Ubuntu','Cantarell','Fira Sans','Droid Sans','Helvetica Neue','sans-serif'"
+                    }
+                },
+                "footer": "<div class=\"cd_wrapper\" data-gr-c-s-loaded=\"true\" cz-shortcut-listen=\"true\" style=\"border-bottom: 1px solid #000;\">\n    <div id=\"__next\">\n        <div class=\"jss4 jss1\">\n            <div class=\"jss5\">\n                <div class=\"jss11 jss17 jss18\">\n                    <div class=\"jss9 jss10 jss7 jss337 TS-Contentful-Section\">\n                        <div class=\"jss11 jss17 jss339 jss340 jss7 jss559 styledContentful\">\n                            <div class=\"jss342\">\n                                <div class=\"jss11 jss16 jss341\">\n                                    <div class=\"jss181 jss182 jss190 jss201\">\n                                        <ul class=\"jss73 jss181 jss227 jss250 jss264 jss343\" itemtype=\"https://schema.org/SiteNavigationElement\" role=\"menu\">\n                                            <li class=\"root jss344\" component=\"[object Object]\" itemprop=\"name\" role=\"menuitem\">\n                                                <a class=\"jss95 jss75 jss80 jss345\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/contact\" itemprop=\"url\" title=\"contact\" linkurl=\"/contact\"><span class=\"jss77\">contact</span><span class=\"jss484\"></span></a>\n                                            </li>\n                                            <li class=\"root jss344\" component=\"[object Object]\" itemprop=\"name\" role=\"menuitem\">\n                                                <a class=\"jss95 jss75 jss80 jss345\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/careers\" itemprop=\"url\" title=\"careers\" linkurl=\"/careers\"><span class=\"jss77\">careers</span><span class=\"jss484\"></span></a>\n                                            </li>\n                                            <li class=\"root jss344\" component=\"[object Object]\" itemprop=\"name\" role=\"menuitem\">\n                                                <a class=\"jss95 jss75 jss80 jss345\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/newsroom\" itemprop=\"url\" title=\"news\" linkurl=\"/newsroom\"><span class=\"jss77\">news</span><span class=\"jss484\"></span></a>\n                                            </li>\n                                        </ul>\n                                        <div class=\"jss181 jss182 jss183 jss190 jss227 jss246 jss260 jss346\">\n                                            <div class=\"jss181 jss182 jss183 jss200 jss348\" itemtype=\"https://schema.org/SiteNavigationElement\" role=\"menu\">\n                                                <li class=\"jss361\" itemprop=\"name\" role=\"menuitem\">\n                                                    <a class=\"jss360\" href=\"https://www.facebook.com/techstars\" target=\"blank\" itemprop=\"url\" title=\"Facebook\"><svg class=\"jss99 jss349\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"FacebookIcon\">\n                                                            <path d=\"M18,0 C19.1045695,0 20,0.8954305 20,2 L20,18 C20,19.1045695 19.1045695,20 18,20 L13,20 L13,12.4705882 L15.5628969,12.4705882 L15.974062,9.64705882 L13,9.64705882 L13,8.44047059 C13,7.35811765 13.3053317,6.82352941 14.3390084,6.82352941 L14.3390084,6.82352941 L16,6.82352941 L16,4.12329412 C15.7079575,4.08470588 15.0912099,4 13.9249613,4 C11.4896728,4 10,5.26023529 10,8.13082353 L10,8.13082353 L10,9.64705882 L7,9.64705882 L7,12.4705882 L10,12.4705882 L10,20 L2,20 C0.8954305,20 0,19.1045695 0,18 L0,2 C0,0.8954305 0.8954305,0 2,0 L18,0 Z\"></path>\n                                                        </svg></a>\n                                                </li>\n                                                <li class=\"jss361\" itemprop=\"name\" role=\"menuitem\">\n                                                    <a class=\"jss360\" href=\"https://www.linkedin.com/company/techstars/\" target=\"blank\" itemprop=\"url\" title=\"LinkedIn\"><svg class=\"jss99 jss349\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"LinkedInIcon\">\n                                                            <path d=\"M18,0 C19.1045695,0 20,0.8954305 20,2 L20,18 C20,19.1045695 19.1045695,20 18,20 L2,20 C0.8954305,20 5.32907052e-15,19.1045695 5.32907052e-15,18 L5.32907052e-15,2 C5.32907052e-15,0.8954305 0.8954305,0 2,0 L18,0 Z M6.93695271,7.36366181 L4.25043783,7.36366181 L4.25043783,16 L6.93695271,16 L6.93695271,7.36366181 Z M13.7770928,7.14893617 C12.4702627,7.14893617 11.5941856,7.8649916 11.2353765,8.543743 L11.2353765,8.543743 L11.1989492,8.543743 L11.1989492,7.36366181 L8.62171629,7.36366181 L8.62171629,16 L11.3064098,16 L11.3064098,11.7273236 C11.3064098,10.6009239 11.521331,9.5100084 12.9192294,9.5100084 C14.2970928,9.5100084 14.3153065,10.7983623 14.3153065,11.800112 L14.3153065,16 L17,16 L17,11.2632979 C17,8.93770997 16.497303,7.14893617 13.7770928,7.14893617 Z M5.56637478,3 C4.70122592,3 4,3.70058791 4,4.56403975 C4,5.4274916 4.70031524,6.12898936 5.56637478,6.12898936 C6.42970228,6.12898936 7.13183888,5.4274916 7.13183888,4.56403975 C7.13183888,3.70149776 6.42970228,3 5.56637478,3 Z\"></path>\n                                                        </svg></a>\n                                                </li>\n                                                <li class=\"jss361\" itemprop=\"name\" role=\"menuitem\">\n                                                    <a class=\"jss360\" href=\"https://www.youtube.com/user/techstarstv\" target=\"blank\" itemprop=\"url\" title=\"Youtube\"><svg class=\"jss99 jss349\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"YoutubeIcon\">\n                                                            <path d=\"M10,2 C6.78,2 2.60066108,2.81038614 2.60066108,2.81038614 L2.59014423,2.82245893 C1.12358708,3.05805137 0,4.32386718 0,5.86329341 L0,10.4992455 L0,14.1351976 C0.00295634125,15.6554753 1.10407708,16.9470136 2.59765623,17.1835772 L2.60066108,17.1881049 C2.60066108,17.1881049 6.78,18 10,18 C13.22,18 17.3993392,17.1881049 17.3993392,17.1881049 C18.8961399,16.9505187 19.9984029,15.6571076 20,14.1367066 L20,10.5007545 L20,5.86329341 C19.9977815,4.34395277 18.896484,3.05156723 17.4023438,2.81491345 C17.3993392,2.81038614 13.22,2 10,2 Z M8,6.5 L14,10 L8,13.5 L8,6.5 Z\"></path>\n                                                        </svg></a>\n                                                </li>\n                                                <li class=\"jss361\" itemprop=\"name\" role=\"menuitem\">\n                                                    <a class=\"jss360\" href=\"https://twitter.com/techstars\" target=\"blank\" itemprop=\"url\" title=\"Twitter\"><svg class=\"jss99 jss349\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"TwitterIcon\">\n                                                            <path d=\"M18,2.30926389e-14 C19.1045695,2.30926389e-14 20,0.8954305 20,2 L20,18 C20,19.1045695 19.1045695,20 18,20 L2,20 C0.8954305,20 1.24344979e-14,19.1045695 1.24344979e-14,18 L1.24344979e-14,2 C1.24344979e-14,0.8954305 0.8954305,2.30926389e-14 2,2.30926389e-14 L18,2.30926389e-14 Z M12.6924734,4.5 C11.1062267,4.5 9.82042998,5.74374083 9.82042998,7.27694164 C9.82042998,7.49455724 9.84627514,7.70696673 9.89473482,7.90948459 C7.50782662,7.79390885 5.39175416,6.68813006 3.9745779,5.00759619 C3.727972,5.41783804 3.58636206,5.89471816 3.58636206,6.4043968 C3.58636206,7.36752804 4.09303488,8.21768659 4.86354371,8.71539117 C4.39294643,8.70081405 3.94980962,8.57586729 3.56267067,8.36814331 L3.56267067,8.40302428 L3.56267067,8.40302428 C3.56267067,9.74880496 4.55232491,10.8712433 5.86665897,11.1258223 C5.62597592,11.1893369 5.37183185,11.2231767 5.10961117,11.2231767 C4.92492596,11.2231767 4.74454829,11.2054759 4.56955502,11.1737186 C4.93515634,12.2768943 5.99588477,13.0801978 7.25260567,13.1025841 C6.26995116,13.8475792 5.03153725,14.2916608 3.68543518,14.2916608 C3.45390562,14.2916608 3.22506827,14.2786455 3,14.2526149 C4.2712588,15.0403001 5.78050844,15.5 7.40283066,15.5 C12.6860121,15.5 15.5742087,11.2684699 15.5742087,7.59867954 C15.5742087,7.47841829 15.5715165,7.35867765 15.5661321,7.23945762 C16.1277259,6.84743717 16.6150148,6.35858299 17,5.80204932 C16.4847121,6.0233092 15.931195,6.17220408 15.3502173,6.23936296 C15.9435791,5.89575938 16.3985616,5.35172038 16.612861,4.70303848 C16.058267,5.02113209 15.4433676,5.25228359 14.7886235,5.37723035 C14.2647206,4.83735624 13.5184416,4.5 12.6924734,4.5 Z\"></path>\n                                                        </svg></a>\n                                                </li>\n                                                <li class=\"jss361\" itemprop=\"name\" role=\"menuitem\">\n                                                    <a class=\"jss360\" href=\"https://www.instagram.com/techstars/\" target=\"blank\" itemprop=\"url\" title=\"Instagram\"><svg class=\"jss99 jss349\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"InstagramIcon\">\n                                                            <path d=\"M14,0 C17.3137085,0 20,2.6862915 20,6 L20,14 C20,17.3137085 17.3137085,20 14,20 L6,20 C2.6862915,20 0,17.3137085 0,14 L0,6 C0,2.6862915 2.6862915,0 6,0 L14,0 Z M10,5 C7.2425,5 5,7.2425 5,10 C5,12.7575 7.2425,15 10,15 C12.7575,15 15,12.7575 15,10 C15,7.2425 12.7575,5 10,5 Z M16,3 C15.5,3 15,3.5 15,4 C15,4.5 15.5,5 16,5 C16.5,5 17,4.5 17,4 C17,3.5 16.5,3 16,3 Z M10,7 C8.34314575,7 7,8.34314575 7,10 C7,11.6568542 8.34314575,13 10,13 C11.6568542,13 13,11.6568542 13,10 C13,8.34314575 11.6568542,7 10,7 Z\"></path>\n                                                        </svg></a>\n                                                </li>\n                                            </div>\n                                        </div>\n                                    </div>\n                                </div>\n                            </div>\n                            <div class=\"jss11 jss16 jss341\">\n                                <div class=\"jss181 jss350\">\n                                    <div class=\"jss181 jss182 jss351\">\n                                        <div class=\"jss181 jss182 jss183 jss185 jss191 jss221 jss235 jss246 jss259 jss352\" itemtype=\"http://schema.org/SiteNavigationElement\" role=\"menu\">\n                                            <a class=\"jss95 jss75 jss80 jss353\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/startups\" itemprop=\"name\" role=\"menuitem\"><span class=\"jss77\">startups</span><span class=\"jss484\"></span></a><a class=\"jss95 jss75 jss80 jss82 jss354\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/accelerators\" subitemprop=\"url\" title=\"accelerators\"><span class=\"jss77\">\n                                                    <h6 class=\"jss144 jss155 jss355\" itemprop=\"name\" role=\"menuitem\">\n                                                        accelerators\n                                                    </h6>\n                                                </span><span class=\"jss484\"></span></a><a class=\"jss95 jss75 jss80 jss82 jss354\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/portfolio\" subitemprop=\"url\" title=\"portfolio\"><span class=\"jss77\">\n                                                    <h6 class=\"jss144 jss155 jss355\" itemprop=\"name\" role=\"menuitem\">\n                                                        portfolio\n                                                    </h6>\n                                                </span><span class=\"jss484\"></span></a><a class=\"jss95 jss75 jss80 jss82 jss354\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/general-interest\" subitemprop=\"url\" title=\"learn more &amp; apply\"><span class=\"jss77\">\n                                                    <h6 class=\"jss144 jss155 jss355\" itemprop=\"name\" role=\"menuitem\">\n                                                        learn more &amp; apply\n                                                    </h6>\n                                                </span><span class=\"jss484\"></span></a>\n                                        </div>\n                                        <div class=\"jss181 jss182 jss183 jss185 jss191 jss221 jss235 jss246 jss259 jss352\" itemtype=\"http://schema.org/SiteNavigationElement\" role=\"menu\">\n                                            <a class=\"jss95 jss75 jss80 jss353\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/corporations\" itemprop=\"name\" role=\"menuitem\"><span class=\"jss77\">corporations</span><span class=\"jss484\"></span></a><a class=\"jss95 jss75 jss80 jss82 jss354\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/accelerator-partnership/\" subitemprop=\"url\" title=\"accelerator partnership\"><span class=\"jss77\">\n                                                    <h6 class=\"jss144 jss155 jss355\" itemprop=\"name\" role=\"menuitem\">\n                                                        accelerator partnership\n                                                    </h6>\n                                                </span><span class=\"jss484\"></span></a><a class=\"jss95 jss75 jss80 jss82 jss354\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/network-engagement/\" subitemprop=\"url\" title=\"network engagement\"><span class=\"jss77\">\n                                                    <h6 class=\"jss144 jss155 jss355\" itemprop=\"name\" role=\"menuitem\">\n                                                        network engagement\n                                                    </h6>\n                                                </span><span class=\"jss484\"></span></a><a class=\"jss95 jss75 jss80 jss82 jss354\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/innovation-bootcamp/\" subitemprop=\"url\" title=\"innovation bootcamp\"><span class=\"jss77\">\n                                                    <h6 class=\"jss144 jss155 jss355\" itemprop=\"name\" role=\"menuitem\">\n                                                        innovation bootcamp\n                                                    </h6>\n                                                </span><span class=\"jss484\"></span></a>\n                                        </div>\n                                        <div class=\"jss181 jss182 jss183 jss185 jss191 jss221 jss235 jss246 jss259 jss352\" itemtype=\"http://schema.org/SiteNavigationElement\" role=\"menu\">\n                                            <a class=\"jss95 jss75 jss80 jss353\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/communities\" itemprop=\"name\" role=\"menuitem\"><span class=\"jss77\">communities</span><span class=\"jss484\"></span></a><a class=\"jss95 jss75 jss80 jss82 jss354\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/ecosystem-development\" subitemprop=\"url\" title=\"ecosystem development\"><span class=\"jss77\">\n                                                    <h6 class=\"jss144 jss155 jss355\" itemprop=\"name\" role=\"menuitem\">\n                                                        ecosystem development\n                                                    </h6>\n                                                </span><span class=\"jss484\"></span></a><a class=\"jss95 jss75 jss80 jss82 jss354\" target=\"_blank\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://startupweekend.org/?__hstc=174924861.3ee6df97730d48710ad3e02aa900e24f.1586806421796.1586806421797.1586806421797.1&amp;__hssc=174924861.1.1586806421797&amp;__hsfp=498573810\" subitemprop=\"url\" title=\"startupweekend.org\"><span class=\"jss77\">\n                                                    <h6 class=\"jss144 jss155 jss355\" itemprop=\"name\" role=\"menuitem\">\n                                                        startupweekend.org\n                                                    </h6>\n                                                    <svg class=\"jss99 jss356\" focusable=\"false\" viewBox=\"0 0 26 26\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"ArrowOutIcon\">\n                                                        <polygon id=\"Path-2\" points=\"19.3753662 9 19.3753662 20.508667 16.6464844 20.508667 16.6464844 13.9057617 9.00280762 21.4073486 7 19.4112549 14.5834961 11.8299561 7.86682129 11.8299561 7.86682129 9\"></polygon>\n                                                    </svg>\n                                                </span><span class=\"jss484\"></span></a><a class=\"jss95 jss75 jss80 jss82 jss354\" target=\"_blank\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://startupweek.co/?__hstc=174924861.3ee6df97730d48710ad3e02aa900e24f.1586806421796.1586806421797.1586806421797.1&amp;__hssc=174924861.1.1586806421797&amp;__hsfp=498573810\" subitemprop=\"url\" title=\"startupweek.co\"><span class=\"jss77\">\n                                                    <h6 class=\"jss144 jss155 jss355\" itemprop=\"name\" role=\"menuitem\">\n                                                        startupweek.co\n                                                    </h6>\n                                                    <svg class=\"jss99 jss356\" focusable=\"false\" viewBox=\"0 0 26 26\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"ArrowOutIcon\">\n                                                        <polygon id=\"Path-2\" points=\"19.3753662 9 19.3753662 20.508667 16.6464844 20.508667 16.6464844 13.9057617 9.00280762 21.4073486 7 19.4112549 14.5834961 11.8299561 7.86682129 11.8299561 7.86682129 9\"></polygon>\n                                                    </svg>\n                                                </span><span class=\"jss484\"></span></a><a class=\"jss95 jss75 jss80 jss82 jss354\" target=\"_blank\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.startupdigest.com/?__hstc=174924861.3ee6df97730d48710ad3e02aa900e24f.1586806421796.1586806421797.1586806421797.1&amp;__hssc=174924861.1.1586806421797&amp;__hsfp=498573810\" subitemprop=\"url\" title=\"startupdigest.com\"><span class=\"jss77\">\n                                                    <h6 class=\"jss144 jss155 jss355\" itemprop=\"name\" role=\"menuitem\">\n                                                        startupdigest.com\n                                                    </h6>\n                                                    <svg class=\"jss99 jss356\" focusable=\"false\" viewBox=\"0 0 26 26\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"ArrowOutIcon\">\n                                                        <polygon id=\"Path-2\" points=\"19.3753662 9 19.3753662 20.508667 16.6464844 20.508667 16.6464844 13.9057617 9.00280762 21.4073486 7 19.4112549 14.5834961 11.8299561 7.86682129 11.8299561 7.86682129 9\"></polygon>\n                                                    </svg>\n                                                </span><span class=\"jss484\"></span></a>\n                                        </div>\n                                        <div class=\"jss181 jss182 jss183 jss185 jss191 jss221 jss235 jss246 jss259 jss352\" itemtype=\"http://schema.org/SiteNavigationElement\" role=\"menu\">\n                                            <a class=\"jss95 jss75 jss80 jss353\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/investors\" itemprop=\"name\" role=\"menuitem\"><span class=\"jss77\">investors</span><span class=\"jss484\"></span></a>\n                                        </div>\n                                        <div class=\"jss181 jss182 jss183 jss185 jss191 jss221 jss235 jss246 jss259 jss352\" itemtype=\"http://schema.org/SiteNavigationElement\" role=\"menu\">\n                                            <a class=\"jss95 jss75 jss80 jss353\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/mission\" itemprop=\"name\" role=\"menuitem\"><span class=\"jss77\">mission</span><span class=\"jss484\"></span></a><a class=\"jss95 jss75 jss80 jss82 jss354\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/code-of-conduct\" subitemprop=\"url\" title=\"code of conduct\"><span class=\"jss77\">\n                                                    <h6 class=\"jss144 jss155 jss355\" itemprop=\"name\" role=\"menuitem\">\n                                                        code of conduct\n                                                    </h6>\n                                                </span><span class=\"jss484\"></span></a><a class=\"jss95 jss75 jss80 jss82 jss354\" target=\"_blank\" tabindex=\"0\" aria-disabled=\"false\" href=\"http://diversity.techstars.com/\" subitemprop=\"url\" title=\"diversity &amp; inclusion\"><span class=\"jss77\">\n                                                    <h6 class=\"jss144 jss155 jss355\" itemprop=\"name\" role=\"menuitem\">\n                                                        diversity &amp; inclusion\n                                                    </h6>\n                                                    <svg class=\"jss99 jss356\" focusable=\"false\" viewBox=\"0 0 26 26\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"ArrowOutIcon\">\n                                                        <polygon id=\"Path-2\" points=\"19.3753662 9 19.3753662 20.508667 16.6464844 20.508667 16.6464844 13.9057617 9.00280762 21.4073486 7 19.4112549 14.5834961 11.8299561 7.86682129 11.8299561 7.86682129 9\"></polygon>\n                                                    </svg>\n                                                </span><span class=\"jss484\"></span></a><a class=\"jss95 jss75 jss80 jss82 jss354\" target=\"_blank\" tabindex=\"0\" aria-disabled=\"false\" href=\"http://diversity.techstars.com/foundation\" subitemprop=\"url\" title=\"Techstars Foundation\"><span class=\"jss77\">\n                                                    <h6 class=\"jss144 jss155 jss355\" itemprop=\"name\" role=\"menuitem\">\n                                                        Techstars Foundation\n                                                    </h6>\n                                                    <svg class=\"jss99 jss356\" focusable=\"false\" viewBox=\"0 0 26 26\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"ArrowOutIcon\">\n                                                        <polygon id=\"Path-2\" points=\"19.3753662 9 19.3753662 20.508667 16.6464844 20.508667 16.6464844 13.9057617 9.00280762 21.4073486 7 19.4112549 14.5834961 11.8299561 7.86682129 11.8299561 7.86682129 9\"></polygon>\n                                                    </svg>\n                                                </span><span class=\"jss484\"></span></a>\n                                        </div>\n                                        <div class=\"jss181 jss182 jss183 jss185 jss191 jss221 jss235 jss246 jss259 jss352\" itemtype=\"http://schema.org/SiteNavigationElement\" role=\"menu\">\n                                            <p class=\"jss144 jss146 jss353\">resources</p>\n                                            <a class=\"jss95 jss75 jss80 jss82 jss354\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/faq/\" subitemprop=\"url\" title=\"faq\"><span class=\"jss77\">\n                                                    <h6 class=\"jss144 jss155 jss355\" itemprop=\"name\" role=\"menuitem\">\n                                                        faq\n                                                    </h6>\n                                                </span><span class=\"jss484\"></span></a><a class=\"jss95 jss75 jss80 jss82 jss354\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/contact\" subitemprop=\"url\" title=\"contact\"><span class=\"jss77\">\n                                                    <h6 class=\"jss144 jss155 jss355\" itemprop=\"name\" role=\"menuitem\">\n                                                        contact\n                                                    </h6>\n                                                </span><span class=\"jss484\"></span></a><a class=\"jss95 jss75 jss80 jss82 jss354\" target=\"_blank\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://brandguide.brandfolder.com/techstars/\" subitemprop=\"url\" title=\"brand guidelines\"><span class=\"jss77\">\n                                                    <h6 class=\"jss144 jss155 jss355\" itemprop=\"name\" role=\"menuitem\">\n                                                        brand guidelines\n                                                    </h6>\n                                                    <svg class=\"jss99 jss356\" focusable=\"false\" viewBox=\"0 0 26 26\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"ArrowOutIcon\">\n                                                        <polygon id=\"Path-2\" points=\"19.3753662 9 19.3753662 20.508667 16.6464844 20.508667 16.6464844 13.9057617 9.00280762 21.4073486 7 19.4112549 14.5834961 11.8299561 7.86682129 11.8299561 7.86682129 9\"></polygon>\n                                                    </svg>\n                                                </span><span class=\"jss484\"></span></a>\n                                        </div>\n                                    </div>\n                                </div>\n                                <div class=\"jss181 jss182 jss205 jss192 jss351\">\n                                    <div class=\"jss181 jss183 jss227 jss235 jss249 jss263\">\n                                        <h6 class=\"jss144 jss155 jss355\">\n                                            © techstars 2024<span class=\"jss359\">|</span><a class=\"jss95 jss75 jss80 jss358\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/privacy-policy\"><span class=\"jss77\">privacy policy</span><span class=\"jss484\"></span></a><span class=\"jss359\">|</span><a class=\"jss95 jss75 jss80 jss358\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/terms-of-use\"><span class=\"jss77\">terms of use</span><span class=\"jss484\"></span></a>\n                                        </h6>\n                                    </div>\n                                    <div class=\"jss181 jss183 jss227\">\n                                        <div class=\"LazyLoad is-visible\">\n                                            <img class=\"jss357\" src=\"https://cdn-customers.getro.com/techstars/images/bcorpcert.png\" />\n                                        </div>\n                                    </div>\n                                </div>\n                            </div>\n                        </div>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </div>\n</div>",
+                "version": "4b709564d8061eb5bdc924643492d0b96a798b75",
+                "header": "<div class=\"cd_wrapper\" data-gr-c-s-loaded=\"true\" cz-shortcut-listen=\"true\">\n  <div id=\"__next\">\n    <div class=\"jss4 jss1\">\n      <div class=\"jss11 jss17 jss18\">\n        <div class=\"jss9 jss10 jss7 jss8 TS-Contentful-Section\">\n          <header class=\"jss44 jss46 jss35 jss37 jss41 jss23\">\n            <div class=\"jss71\">\n              <a href=\"https://www.techstars.com/\" class=\"jss72\">\n                <img alt=\"Techstars Logo\" width=\"174px\" src=\"https://cdn-customers.getro.com/techstars/images/logo-dark.png\">\n              </a>\n            </div>\n            <ul class=\"jss73 jss25\" itemscope=\"\" itemtype=\"https://schema.org/SiteNavigationElement\" role=\"menu\">\n              <li class=\"root\" itemprop=\"name\" role=\"menuitem\">\n                <a class=\"jss95 jss75 jss80 jss26\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/startups\" itemprop=\"url\" title=\"startups\">\n                  <span class=\"jss77\">\n                    <p class=\"\">startups</p>\n                  </span>\n                  <span class=\"jss492\"></span>\n                </a>\n              </li>\n              <li class=\"root\" itemprop=\"name\" role=\"menuitem\">\n                <a class=\"jss95 jss75 jss80 jss26\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/corporations\" itemprop=\"url\" title=\"corporations\">\n                  <span class=\"jss77\">\n                    <p class=\"\">corporations</p>\n                  </span>\n                  <span class=\"jss492\"></span>\n                </a>\n              </li>\n              <li class=\"root\" itemprop=\"name\" role=\"menuitem\">\n                <a class=\"jss95 jss75 jss80 jss26\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/communities\" itemprop=\"url\" title=\"communities\">\n                  <span class=\"jss77\">\n                    <p class=\"\">communities</p>\n                  </span>\n                  <span class=\"jss492\"></span>\n                </a>\n              </li>\n              <li class=\"root\" itemprop=\"name\" role=\"menuitem\">\n                <a class=\"jss95 jss75 jss80 jss26\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/investors\" itemprop=\"url\" title=\"investors\">\n                  <span class=\"jss77\">\n                    <p class=\"\">investors</p>\n                  </span>\n                  <span class=\"jss492\"></span>\n                </a>\n              </li>\n              <li class=\"root\" itemprop=\"name\" role=\"menuitem\">\n                <a class=\"jss95 jss75 jss80 jss26\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/mission\" itemprop=\"url\" title=\"mission\">\n                  <span class=\"jss77\">\n                    <p class=\"\">mission</p>\n                  </span>\n                  <span class=\"jss492\"></span>\n                </a>\n              </li>\n            </ul>\n            <ul class=\"jss98 jss32\" itemscope=\"\" itemtype=\"https://schema.org/SiteNavigationElement\" role=\"menu\">\n              <li class=\"root\">\n                <button class=\"js--open jss95 jss75 jss80 jss33\" target=\"_self\" tabindex=\"0\" type=\"button\" itemprop=\"name\" role=\"menuitem\" title=\"Open full menu\">\n                  <span class=\"jss77\">\n                    <svg class=\"jss99 jss102\" focusable=\"false\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"HamburgerIcon\">\n                      <path d=\"M0,1.5 L20,1.5 L20,4.5 L0,4.5 L0,1.5 Z M0,9 L20,9 L20,12 L0,12 L0,9 Z M0,16.5 L20,16.5 L20,19.5 L0,19.5 L0,16.5 Z\"></path>\n                    </svg>\n                  </span>\n                  <span class=\"jss492\"></span>\n                </button>\n              </li>\n            </ul>\n            <div class=\"jss1986 js--menu\" style=\"display: none;overflow: auto;\">\n              <div class=\"jss1987\">\n                <div class=\"jss1988\">\n                  <img alt=\"Techstars logo\" src=\"https://cdn.brandfolder.io/70W92OEX/as/q0vc05-3hg50o-8p4uw5/logo-dark.png\" width=\"174px\">\n                </div>\n                <ul class=\"jss73 jss1989\" itemscope=\"\" itemtype=\"https://schema.org/SiteNavigationElement\" role=\"menu\">\n                  <li class=\"root\" itemprop=\"name\" role=\"menuitem\">\n                    <a class=\"jss95 jss75 jss80 jss1992\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/startups\" itemprop=\"url\" title=\"startups\">\n                      <span class=\"jss77\">startups</span>\n                      <span class=\"jss492\"></span>\n                    </a>\n                  </li>\n                  <li class=\"root\" itemprop=\"name\" role=\"menuitem\">\n                    <a class=\"jss95 jss75 jss80 jss1992\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/corporations\" itemprop=\"url\" title=\"corporations\">\n                      <span class=\"jss77\">corporations</span>\n                      <span class=\"jss492\"></span>\n                    </a>\n                  </li>\n                  <li class=\"root\" itemprop=\"name\" role=\"menuitem\">\n                    <a class=\"jss95 jss75 jss80 jss1992\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/communities\" itemprop=\"url\" title=\"communities\">\n                      <span class=\"jss77\">communities</span>\n                      <span class=\"jss492\"></span>\n                    </a>\n                  </li>\n                  <li class=\"root\" itemprop=\"name\" role=\"menuitem\">\n                    <a class=\"jss95 jss75 jss80 jss1992\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/investors\" itemprop=\"url\" title=\"investors\">\n                      <span class=\"jss77\">investors</span>\n                      <span class=\"jss492\"></span>\n                    </a>\n                  </li>\n                  <li class=\"root\" itemprop=\"name\" role=\"menuitem\">\n                    <a class=\"jss95 jss75 jss80 jss1992\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/mission\" itemprop=\"url\" title=\"mission\">\n                      <span class=\"jss77\">mission</span>\n                      <span class=\"jss492\"></span>\n                    </a>\n                  </li>\n                  <li class=\"root\" itemprop=\"name\" role=\"menuitem\">\n                    <a class=\"jss95 jss75 jss80 jss1992\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/newsroom\" itemprop=\"url\" title=\"news\">\n                      <span class=\"jss77\">news</span>\n                      <span class=\"jss492\"></span>\n                    </a>\n                  </li>\n                </ul>\n                <ul class=\"jss73 jss1990\" itemscope=\"\" itemtype=\"https://schema.org/SiteNavigationElement\" role=\"menu\">\n                  <li class=\"root jss1993\" itemprop=\"name\" role=\"menuitem\">\n                    <a class=\"jss95 jss75 jss80 jss1993\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/accelerators\" itemprop=\"url\" title=\"accelerators\">\n                      <span class=\"jss77\">accelerators</span>\n                      <span class=\"jss492\"></span>\n                    </a>\n                  </li>\n                  <li class=\"root jss1993\" itemprop=\"name\" role=\"menuitem\">\n                    <a class=\"jss95 jss75 jss80 jss1993\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/portfolio\" itemprop=\"url\" title=\"portfolio\">\n                      <span class=\"jss77\">portfolio</span>\n                      <span class=\"jss492\"></span>\n                    </a>\n                  </li>\n                  <li class=\"root jss1993\" itemprop=\"name\" role=\"menuitem\">\n                    <a class=\"jss95 jss75 jss80 jss1993\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/careers/\" itemprop=\"url\" title=\"careers\">\n                      <span class=\"jss77\">careers</span>\n                      <span class=\"jss492\"></span>\n                    </a>\n                  </li>\n                  <li class=\"root jss1993\" itemprop=\"name\" role=\"menuitem\">\n                    <a class=\"jss95 jss75 jss80 jss1993\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/contact/\" itemprop=\"url\" title=\"contact\">\n                      <span class=\"jss77\">contact</span>\n                      <span class=\"jss492\"></span>\n                    </a>\n                  </li>\n                  <div class=\"jss181 jss182 jss183 jss1995\" itemtype=\"https://schema.org/SiteNavigationElement\" role=\"menu\">\n                    <li class=\"jss361\" itemprop=\"name\" role=\"menuitem\">\n                      <a class=\"jss360\" href=\"https://www.facebook.com/techstars\" target=\"blank\" itemprop=\"url\" title=\"Facebook\">\n                        <svg class=\"jss99 jss1998\" focusable=\"false\" viewBox=\"0 0 34 34\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"FacebookIcon\">\n                          <path d=\"M18,0 C19.1045695,0 20,0.8954305 20,2 L20,18 C20,19.1045695 19.1045695,20 18,20 L13,20 L13,12.4705882 L15.5628969,12.4705882 L15.974062,9.64705882 L13,9.64705882 L13,8.44047059 C13,7.35811765 13.3053317,6.82352941 14.3390084,6.82352941 L14.3390084,6.82352941 L16,6.82352941 L16,4.12329412 C15.7079575,4.08470588 15.0912099,4 13.9249613,4 C11.4896728,4 10,5.26023529 10,8.13082353 L10,8.13082353 L10,9.64705882 L7,9.64705882 L7,12.4705882 L10,12.4705882 L10,20 L2,20 C0.8954305,20 0,19.1045695 0,18 L0,2 C0,0.8954305 0.8954305,0 2,0 L18,0 Z\"></path>\n                        </svg>\n                      </a>\n                    </li>\n                    <li class=\"jss361\" itemprop=\"name\" role=\"menuitem\">\n                      <a class=\"jss360\" href=\"https://www.linkedin.com/company/techstars/\" target=\"blank\" itemprop=\"url\" title=\"LinkedIn\">\n                        <svg class=\"jss99 jss1998\" focusable=\"false\" viewBox=\"0 0 34 34\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"LinkedInIcon\">\n                          <path d=\"M18,0 C19.1045695,0 20,0.8954305 20,2 L20,18 C20,19.1045695 19.1045695,20 18,20 L2,20 C0.8954305,20 5.32907052e-15,19.1045695 5.32907052e-15,18 L5.32907052e-15,2 C5.32907052e-15,0.8954305 0.8954305,0 2,0 L18,0 Z M6.93695271,7.36366181 L4.25043783,7.36366181 L4.25043783,16 L6.93695271,16 L6.93695271,7.36366181 Z M13.7770928,7.14893617 C12.4702627,7.14893617 11.5941856,7.8649916 11.2353765,8.543743 L11.2353765,8.543743 L11.1989492,8.543743 L11.1989492,7.36366181 L8.62171629,7.36366181 L8.62171629,16 L11.3064098,16 L11.3064098,11.7273236 C11.3064098,10.6009239 11.521331,9.5100084 12.9192294,9.5100084 C14.2970928,9.5100084 14.3153065,10.7983623 14.3153065,11.800112 L14.3153065,16 L17,16 L17,11.2632979 C17,8.93770997 16.497303,7.14893617 13.7770928,7.14893617 Z M5.56637478,3 C4.70122592,3 4,3.70058791 4,4.56403975 C4,5.4274916 4.70031524,6.12898936 5.56637478,6.12898936 C6.42970228,6.12898936 7.13183888,5.4274916 7.13183888,4.56403975 C7.13183888,3.70149776 6.42970228,3 5.56637478,3 Z\"></path>\n                        </svg>\n                      </a>\n                    </li>\n                    <li class=\"jss361\" itemprop=\"name\" role=\"menuitem\">\n                      <a class=\"jss360\" href=\"https://www.youtube.com/user/techstarstv\" target=\"blank\" itemprop=\"url\" title=\"Youtube\">\n                        <svg class=\"jss99 jss1998\" focusable=\"false\" viewBox=\"0 0 34 34\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"YoutubeIcon\">\n                          <path d=\"M10,2 C6.78,2 2.60066108,2.81038614 2.60066108,2.81038614 L2.59014423,2.82245893 C1.12358708,3.05805137 0,4.32386718 0,5.86329341 L0,10.4992455 L0,14.1351976 C0.00295634125,15.6554753 1.10407708,16.9470136 2.59765623,17.1835772 L2.60066108,17.1881049 C2.60066108,17.1881049 6.78,18 10,18 C13.22,18 17.3993392,17.1881049 17.3993392,17.1881049 C18.8961399,16.9505187 19.9984029,15.6571076 20,14.1367066 L20,10.5007545 L20,5.86329341 C19.9977815,4.34395277 18.896484,3.05156723 17.4023438,2.81491345 C17.3993392,2.81038614 13.22,2 10,2 Z M8,6.5 L14,10 L8,13.5 L8,6.5 Z\"></path>\n                        </svg>\n                      </a>\n                    </li>\n                    <li class=\"jss361\" itemprop=\"name\" role=\"menuitem\">\n                      <a class=\"jss360\" href=\"https://twitter.com/techstars\" target=\"blank\" itemprop=\"url\" title=\"Twitter\">\n                        <svg class=\"jss99 jss1998\" focusable=\"false\" viewBox=\"0 0 34 34\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"TwitterIcon\">\n                          <path d=\"M18,2.30926389e-14 C19.1045695,2.30926389e-14 20,0.8954305 20,2 L20,18 C20,19.1045695 19.1045695,20 18,20 L2,20 C0.8954305,20 1.24344979e-14,19.1045695 1.24344979e-14,18 L1.24344979e-14,2 C1.24344979e-14,0.8954305 0.8954305,2.30926389e-14 2,2.30926389e-14 L18,2.30926389e-14 Z M12.6924734,4.5 C11.1062267,4.5 9.82042998,5.74374083 9.82042998,7.27694164 C9.82042998,7.49455724 9.84627514,7.70696673 9.89473482,7.90948459 C7.50782662,7.79390885 5.39175416,6.68813006 3.9745779,5.00759619 C3.727972,5.41783804 3.58636206,5.89471816 3.58636206,6.4043968 C3.58636206,7.36752804 4.09303488,8.21768659 4.86354371,8.71539117 C4.39294643,8.70081405 3.94980962,8.57586729 3.56267067,8.36814331 L3.56267067,8.40302428 L3.56267067,8.40302428 C3.56267067,9.74880496 4.55232491,10.8712433 5.86665897,11.1258223 C5.62597592,11.1893369 5.37183185,11.2231767 5.10961117,11.2231767 C4.92492596,11.2231767 4.74454829,11.2054759 4.56955502,11.1737186 C4.93515634,12.2768943 5.99588477,13.0801978 7.25260567,13.1025841 C6.26995116,13.8475792 5.03153725,14.2916608 3.68543518,14.2916608 C3.45390562,14.2916608 3.22506827,14.2786455 3,14.2526149 C4.2712588,15.0403001 5.78050844,15.5 7.40283066,15.5 C12.6860121,15.5 15.5742087,11.2684699 15.5742087,7.59867954 C15.5742087,7.47841829 15.5715165,7.35867765 15.5661321,7.23945762 C16.1277259,6.84743717 16.6150148,6.35858299 17,5.80204932 C16.4847121,6.0233092 15.931195,6.17220408 15.3502173,6.23936296 C15.9435791,5.89575938 16.3985616,5.35172038 16.612861,4.70303848 C16.058267,5.02113209 15.4433676,5.25228359 14.7886235,5.37723035 C14.2647206,4.83735624 13.5184416,4.5 12.6924734,4.5 Z\"></path>\n                        </svg>\n                      </a>\n                    </li>\n                    <li class=\"jss361\" itemprop=\"name\" role=\"menuitem\">\n                      <a class=\"jss360\" href=\"https://www.instagram.com/techstars/\" target=\"blank\" itemprop=\"url\" title=\"Instagram\">\n                        <svg class=\"jss99 jss1998\" focusable=\"false\" viewBox=\"0 0 34 34\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"InstagramIcon\">\n                          <path d=\"M14,0 C17.3137085,0 20,2.6862915 20,6 L20,14 C20,17.3137085 17.3137085,20 14,20 L6,20 C2.6862915,20 0,17.3137085 0,14 L0,6 C0,2.6862915 2.6862915,0 6,0 L14,0 Z M10,5 C7.2425,5 5,7.2425 5,10 C5,12.7575 7.2425,15 10,15 C12.7575,15 15,12.7575 15,10 C15,7.2425 12.7575,5 10,5 Z M16,3 C15.5,3 15,3.5 15,4 C15,4.5 15.5,5 16,5 C16.5,5 17,4.5 17,4 C17,3.5 16.5,3 16,3 Z M10,7 C8.34314575,7 7,8.34314575 7,10 C7,11.6568542 8.34314575,13 10,13 C11.6568542,13 13,11.6568542 13,10 C13,8.34314575 11.6568542,7 10,7 Z\"></path>\n                        </svg>\n                      </a>\n                    </li>\n                  </div>\n                </ul>\n                <li class=\"root jss1991\" itemprop=\"name\" role=\"menuitem\">\n                  <button class=\"js--close jss95 jss75 jss80 jss1994\" target=\"_self\" tabindex=\"0\" type=\"button\" itemprop=\"url\" title=\"Close Menu\">\n                    <span class=\"jss77\">\n                      <svg class=\"jss99 jss1999\" focusable=\"false\" viewBox=\"0 0 26 26\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"CloseIcon\">\n                        <path d=\"M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z\"></path>\n                      </svg>\n                    </span>\n                    <span class=\"jss492\"></span>\n                  </button>\n                </li>\n              </div>\n              <div>\n                <div class=\"jss2000\">\n                  <div class=\"jss181 jss182 jss183 jss2001\" jusitfy=\"space-between\">\n                    <div class=\"jss71\">\n                      <a href=\"https://www.techstars.com/\" class=\"jss72\">\n                        <img alt=\"Techstars Logo\" width=\"174px\" src=\"https://cdn.brandfolder.io/70W92OEX/as/q0vc05-3hg50o-8p4uw5/logo-dark.png\">\n                      </a>\n                    </div>\n                    <button class=\"js--close jss95 jss75 jss80 jss2010\" target=\"_self\" tabindex=\"0\" type=\"button\" justify=\"space-between\" itemprop=\"name\" role=\"menuitem\" title=\"Close Menu\">\n                      <span class=\"jss77\">\n                        <svg class=\"jss99 jss2011\" focusable=\"false\" viewBox=\"0 0 20 20\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"CloseIcon\">\n                          <path d=\"M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z\"></path>\n                        </svg>\n                      </span>\n                      <span class=\"jss492\"></span>\n                    </button>\n                  </div>\n                  <div class=\"js--submenu-buttons jss181 jss182 jss185 jss2002\" itemtype=\"https://schema.org/SiteNavigationElement\" role=\"menu\">\n                    <button class=\"js--submenu-open jss95 jss75 jss80 jss2003\" target=\"_self\" tabindex=\"0\" type=\"button\" itemprop=\"url\" data-targ=\"startups\" title=\"the line\">\n                      <span class=\"jss77\">startups<svg class=\"jss99 jss2012\" focusable=\"false\" viewBox=\"0 0 8 20\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"CarrotRightIcon\">\n                          <polygon id=\"Border\" transform=\"translate(-6.000000, 0.000000)\" points=\"17.4 10 7.43574773 20 6 18.560273 14.5925779 9.97727668 6.02274868 1.41700371 7.43574773 -3.55271368e-15\"></polygon>\n                        </svg>\n                      </span>\n                      <span class=\"jss492\"></span>\n                    </button>\n                    <button class=\"js--submenu-open jss95 jss75 jss80 jss2003\" target=\"_self\" tabindex=\"0\" type=\"button\" itemprop=\"url\" data-targ=\"corps\" title=\"the line\">\n                      <span class=\"jss77\">corporations<svg class=\"jss99 jss2012\" focusable=\"false\" viewBox=\"0 0 8 20\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"CarrotRightIcon\">\n                          <polygon id=\"Border\" transform=\"translate(-6.000000, 0.000000)\" points=\"17.4 10 7.43574773 20 6 18.560273 14.5925779 9.97727668 6.02274868 1.41700371 7.43574773 -3.55271368e-15\"></polygon>\n                        </svg>\n                      </span>\n                      <span class=\"jss492\"></span>\n                    </button>\n                    <button class=\"js--submenu-open jss95 jss75 jss80 jss2003\" target=\"_self\" tabindex=\"0\" type=\"button\" itemprop=\"url\" data-targ=\"comms\" title=\"the line\">\n                      <span class=\"jss77\">communities<svg class=\"jss99 jss2012\" focusable=\"false\" viewBox=\"0 0 8 20\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"CarrotRightIcon\">\n                          <polygon id=\"Border\" transform=\"translate(-6.000000, 0.000000)\" points=\"17.4 10 7.43574773 20 6 18.560273 14.5925779 9.97727668 6.02274868 1.41700371 7.43574773 -3.55271368e-15\"></polygon>\n                        </svg>\n                      </span>\n                      <span class=\"jss492\"></span>\n                    </button>\n                    <button class=\"js--submenu-open jss95 jss75 jss80 jss2003\" target=\"_self\" tabindex=\"0\" type=\"button\" itemprop=\"url\" data-targ=\"invs\" title=\"the line\">\n                      <span class=\"jss77\">investors<svg class=\"jss99 jss2012\" focusable=\"false\" viewBox=\"0 0 8 20\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"CarrotRightIcon\">\n                          <polygon id=\"Border\" transform=\"translate(-6.000000, 0.000000)\" points=\"17.4 10 7.43574773 20 6 18.560273 14.5925779 9.97727668 6.02274868 1.41700371 7.43574773 -3.55271368e-15\"></polygon>\n                        </svg>\n                      </span>\n                      <span class=\"jss492\"></span>\n                    </button>\n                    <button class=\"js--submenu-open jss95 jss75 jss80 jss2003\" target=\"_self\" tabindex=\"0\" type=\"button\" itemprop=\"url\" data-targ=\"startups\" data-targ=\"miss\" title=\"the line\">\n                      <span class=\"jss77\">mission<svg class=\"jss99 jss2012\" focusable=\"false\" viewBox=\"0 0 8 20\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"CarrotRightIcon\">\n                          <polygon id=\"Border\" transform=\"translate(-6.000000, 0.000000)\" points=\"17.4 10 7.43574773 20 6 18.560273 14.5925779 9.97727668 6.02274868 1.41700371 7.43574773 -3.55271368e-15\"></polygon>\n                        </svg>\n                      </span>\n                      <span class=\"jss492\"></span>\n                    </button>\n                  </div>\n                  <div style=\"display: none;\" class=\"js--submenu-item jss181 jss182 jss185 jss842\" data-targ=\"startups\" itemtype=\"https://schema.org/SiteNavigationElement\" role=\"menu\">\n                    <div class=\"jss181 jss183 jss227\" itemprop=\"name\" role=\"menuitem\">\n                      <button class=\"js--submenu-back jss95 jss75 jss80 jss843\" target=\"_self\" tabindex=\"0\" type=\"button\">\n                        <span class=\"jss77\">\n                          <svg class=\"jss99 jss853\" focusable=\"false\" viewBox=\"10 0 8 20\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"CarrotLeftIcon\">\n                            <polygon id=\"Border\" transform=\"translate(11.700000, 10.000000) rotate(-180.000000) translate(-11.700000, -10.000000) \" points=\"17.4 10 7.43574773 20 6 18.560273 14.5925779 9.97727668 6.02274868 1.41700371 7.43574773 -3.55271368e-15\"></polygon>\n                          </svg>startups\n                        </span>\n                        <span class=\"jss484\"></span>\n                      </button>\n                    </div>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/startups\" itemprop=\"url\" title=\"overview\">\n                      <span class=\"jss77\">\n                        <span target=\"_self\" href=\"https://www.techstars.com/startups\">\n                          <h6 class=\"jss144 jss155 jss848\">overview</h6>\n                          <p class=\"jss144 jss145 jss849\">Learn how Techstars can scale your vision.</p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/accelerators\" itemprop=\"url\" title=\"accelerators\">\n                      <span class=\"jss77\">\n                        <span target=\"_self\" href=\"https://www.techstars.com/accelerators\">\n                          <h6 class=\"jss144 jss155 jss848\">accelerators</h6>\n                          <p class=\"jss144 jss145 jss849\">Find a program</p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/portfolio\" itemprop=\"url\" title=\"portfolio\">\n                      <span class=\"jss77\">\n                        <span target=\"_self\" href=\"https://www.techstars.com/portfolio\">\n                          <h6 class=\"jss144 jss155 jss848\">portfolio</h6>\n                          <p class=\"jss144 jss145 jss849\">See the companies we've helped to grow.</p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/general-interest\" itemprop=\"url\" title=\"learn more &amp;apply\">\n                      <span class=\"jss77\">\n                        <span target=\"_self\" href=\"https://www.techstars.com/general-interest\">\n                          <h6 class=\"jss144 jss155 jss848\">learn more &amp; apply</h6>\n                          <p class=\"jss144 jss145 jss849\">Let's start the conversation.</p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                  </div>\n                  <div style=\"display: none;\" class=\"js--submenu-item jss181 jss182 jss185 jss842\" data-targ=\"corps\" itemtype=\"https://schema.org/SiteNavigationElement\" role=\"menu\">\n                    <div class=\"jss181 jss183 jss227\" itemprop=\"name\" role=\"menuitem\">\n                      <button class=\"js--submenu-back jss95 jss75 jss80 jss843\" target=\"_self\" tabindex=\"0\" type=\"button\">\n                        <span class=\"jss77\">\n                          <svg class=\"jss99 jss853\" focusable=\"false\" viewBox=\"10 0 8 20\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"CarrotLeftIcon\">\n                            <polygon id=\"Border\" transform=\"translate(11.700000, 10.000000) rotate(-180.000000) translate(-11.700000, -10.000000) \" points=\"17.4 10 7.43574773 20 6 18.560273 14.5925779 9.97727668 6.02274868 1.41700371 7.43574773 -3.55271368e-15\"></polygon>\n                          </svg>corporations\n                        </span>\n                        <span class=\"jss484\"></span>\n                      </button>\n                    </div>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/corporations\" itemprop=\"url\" title=\"overview\">\n                      <span class=\"jss77\">\n                        <span target=\"_self\" href=\"https://www.techstars.com/corporations\">\n                          <h6 class=\"jss144 jss155 jss848\">overview</h6>\n                          <p class=\"jss144 jss145 jss849\">See how Techstars partnerships fuel innovation.</p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/accelerator-partnership/\" itemprop=\"url\" title=\"accelerator partnership\">\n                      <span class=\"jss77\">\n                        <span target=\"_self\" href=\"https://www.techstars.com/accelerator-partnership/\">\n                          <h6 class=\"jss144 jss155 jss848\">accelerator partnership</h6>\n                          <p class=\"jss144 jss145 jss849\">Future-proof your business with startups in your field.</p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/network-engagement/\" itemprop=\"url\" title=\"network engagement\">\n                      <span class=\"jss77\">\n                        <span target=\"_self\" href=\"https://www.techstars.com/network-engagement/\">\n                          <h6 class=\"jss144 jss155 jss848\">network engagement</h6>\n                          <p class=\"jss144 jss145 jss849\">Get access to the global Techstars Network of founders. </p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/innovation-bootcamp/\" itemprop=\"url\" title=\"innovation bootcamp\">\n                      <span class=\"jss77\">\n                        <span target=\"_self\" href=\"https://www.techstars.com/innovation-bootcamp/\">\n                          <h6 class=\"jss144 jss155 jss848\">innovation bootcamp</h6>\n                          <p class=\"jss144 jss145 jss849\">Empower your internal team with new tools and frameworks. </p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                  </div>\n                  <div style=\"display: none;\" class=\"js--submenu-item jss181 jss182 jss185 jss842\" data-targ=\"comms\" itemtype=\"https://schema.org/SiteNavigationElement\" role=\"menu\">\n                    <div class=\"jss181 jss183 jss227\" itemprop=\"name\" role=\"menuitem\">\n                      <button class=\"js--submenu-back jss95 jss75 jss80 jss843\" target=\"_self\" tabindex=\"0\" type=\"button\">\n                        <span class=\"jss77\">\n                          <svg class=\"jss99 jss853\" focusable=\"false\" viewBox=\"10 0 8 20\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"CarrotLeftIcon\">\n                            <polygon id=\"Border\" transform=\"translate(11.700000, 10.000000) rotate(-180.000000) translate(-11.700000, -10.000000) \" points=\"17.4 10 7.43574773 20 6 18.560273 14.5925779 9.97727668 6.02274868 1.41700371 7.43574773 -3.55271368e-15\"></polygon>\n                          </svg>communities\n                        </span>\n                        <span class=\"jss484\"></span>\n                      </button>\n                    </div>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/communities\" itemprop=\"url\" title=\"overview\">\n                      <span class=\"jss77\">\n                        <span target=\"_self\" href=\"https://www.techstars.com/communities\">\n                          <h6 class=\"jss144 jss155 jss848\">overview</h6>\n                          <p class=\"jss144 jss145 jss849\">Learn how Techstars is helping entrepreneurs in your community. </p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/ecosystem-development\" itemprop=\"url\" title=\"ecosystem development\">\n                      <span class=\"jss77\">\n                        <span target=\"_self\" href=\"https://www.techstars.com/ecosystem-development\">\n                          <h6 class=\"jss144 jss155 jss848\">ecosystem development</h6>\n                          <p class=\"jss144 jss145 jss849\">Transform your startup community into a thriving ecosystem.</p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://startupweekend.org/\" itemprop=\"url\" title=\"startupweekend.org\">\n                      <span class=\"jss77\">\n                        <span target=\"_blank\" href=\"https://startupweekend.org/\">\n                          <h6 class=\"jss144 jss155 jss848\">startupweekend.org</h6>\n                          <p class=\"jss144 jss145 jss849\">Start building your future in just 54 hours. </p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://startupweek.co/\" itemprop=\"url\" title=\"startupweek.co\">\n                      <span class=\"jss77\">\n                        <span target=\"_blank\" href=\"https://startupweek.co/\">\n                          <h6 class=\"jss144 jss155 jss848\">startupweek.co</h6>\n                          <p class=\"jss144 jss145 jss849\">Celebrate entrepreneurs in communities across the world. </p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.startupdigest.com/\" itemprop=\"url\" title=\"startupdigest.com\">\n                      <span class=\"jss77\">\n                        <span target=\"_blank\" href=\"https://www.startupdigest.com/\">\n                          <h6 class=\"jss144 jss155 jss848\">startupdigest.com</h6>\n                          <p class=\"jss144 jss145 jss849\">Explore the personalized insider newsletter for all things startup.</p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                  </div>\n                  <div style=\"display: none;\" class=\"js--submenu-item jss181 jss182 jss185 jss842\" data-targ=\"invs\" itemtype=\"https://schema.org/SiteNavigationElement\" role=\"menu\">\n                    <div class=\"jss181 jss183 jss227\" itemprop=\"name\" role=\"menuitem\">\n                      <button class=\"js--submenu-back jss95 jss75 jss80 jss843\" target=\"_self\" tabindex=\"0\" type=\"button\">\n                        <span class=\"jss77\">\n                          <svg class=\"jss99 jss853\" focusable=\"false\" viewBox=\"10 0 8 20\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"CarrotLeftIcon\">\n                            <polygon id=\"Border\" transform=\"translate(11.700000, 10.000000) rotate(-180.000000) translate(-11.700000, -10.000000) \" points=\"17.4 10 7.43574773 20 6 18.560273 14.5925779 9.97727668 6.02274868 1.41700371 7.43574773 -3.55271368e-15\"></polygon>\n                          </svg>investors\n                        </span>\n                        <span class=\"jss484\"></span>\n                      </button>\n                    </div>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/investors\" itemprop=\"url\" title=\"overview\">\n                      <span class=\"jss77\">\n                        <span target=\"_self\" href=\"https://www.techstars.com/investors\">\n                          <h6 class=\"jss144 jss155 jss848\">overview</h6>\n                          <p class=\"jss144 jss145 jss849\">Learn how Techstars invests in the future. </p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                  </div>\n                  <div style=\"display: none;\" class=\"js--submenu-item jss181 jss182 jss185 jss842\" data-targ=\"miss\" itemtype=\"https://schema.org/SiteNavigationElement\" role=\"menu\">\n                    <div class=\"jss181 jss183 jss227\" itemprop=\"name\" role=\"menuitem\">\n                      <button class=\"js--submenu-back jss95 jss75 jss80 jss843\" target=\"_self\" tabindex=\"0\" type=\"button\">\n                        <span class=\"jss77\">\n                          <svg class=\"jss99 jss853\" focusable=\"false\" viewBox=\"10 0 8 20\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"CarrotLeftIcon\">\n                            <polygon id=\"Border\" transform=\"translate(11.700000, 10.000000) rotate(-180.000000) translate(-11.700000, -10.000000) \" points=\"17.4 10 7.43574773 20 6 18.560273 14.5925779 9.97727668 6.02274868 1.41700371 7.43574773 -3.55271368e-15\"></polygon>\n                          </svg>mission\n                        </span>\n                        <span class=\"jss484\"></span>\n                      </button>\n                    </div>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/mission\" itemprop=\"url\" title=\"overview\">\n                      <span class=\"jss77\">\n                        <span target=\"_self\" href=\"https://www.techstars.com/mission\">\n                          <h6 class=\"jss144 jss155 jss848\">overview</h6>\n                          <p class=\"jss144 jss145 jss849\">Learn more about the values that drive us. </p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/code-of-conduct\" itemprop=\"url\" title=\"code of conduct\">\n                      <span class=\"jss77\">\n                        <span target=\"_self\" href=\"https://www.techstars.com/code-of-conduct\">\n                          <h6 class=\"jss144 jss155 jss848\">code of conduct</h6>\n                          <p class=\"jss144 jss145 jss849\">Dive deeper into the standards we live by. </p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"http://diversity.techstars.com/\" itemprop=\"url\" title=\"diversity &amp;inclusion\">\n                      <span class=\"jss77\">\n                        <span target=\"_blank\" href=\"http://diversity.techstars.com/\">\n                          <h6 class=\"jss144 jss155 jss848\">diversity &amp; inclusion</h6>\n                          <p class=\"jss144 jss145 jss849\"></p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                    <a class=\"jss95 jss75 jss80 jss847\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"http://diversity.techstars.com/foundation\" itemprop=\"url\" title=\"Techstars Foundation\">\n                      <span class=\"jss77\">\n                        <span target=\"_blank\" href=\"http://diversity.techstars.com/foundation\">\n                          <h6 class=\"jss144 jss155 jss848\">Techstars Foundation</h6>\n                          <p class=\"jss144 jss145 jss849\"></p>\n                        </span>\n                      </span>\n                      <span class=\"jss484\"></span>\n                    </a>\n                  </div>\n                  <ul class=\"js--submenu-links jss73 jss181 jss227 jss250 jss264 jss2004\" itemtype=\"https://schema.org/SiteNavigationElement\" role=\"menu\">\n                    <li class=\"root jss2005\" component=\"[object Object]\" itemprop=\"name\" role=\"menuitem\">\n                      <a class=\"jss95 jss75 jss80 jss2006\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/contact\" title=\"the line\">\n                        <span class=\"jss77\">contact</span>\n                        <span class=\"jss492\"></span>\n                      </a>\n                    </li>\n                    <li class=\"root jss2005\" component=\"[object Object]\" itemprop=\"name\" role=\"menuitem\">\n                      <a class=\"jss95 jss75 jss80 jss2006\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/careers\" title=\"the line\">\n                        <span class=\"jss77\">careers</span>\n                        <span class=\"jss492\"></span>\n                      </a>\n                    </li>\n                    <li class=\"root jss2005\" component=\"[object Object]\" itemprop=\"name\" role=\"menuitem\">\n                      <a class=\"jss95 jss75 jss80 jss2006\" target=\"_self\" tabindex=\"0\" aria-disabled=\"false\" href=\"https://www.techstars.com/newsroom\" title=\"the line\">\n                        <span class=\"jss77\">news</span>\n                        <span class=\"jss492\"></span>\n                      </a>\n                    </li>\n                  </ul>\n                  <div class=\"js--submenu-social jss181 jss182 jss183 jss2004\" itemtype=\"https://schema.org/SiteNavigationElement\" role=\"menu\">\n                    <div class=\"jss181 jss182 jss183\" itemtype=\"https://schema.org/SiteNavigationElement\" role=\"menu\">\n                      <li class=\"jss361\" itemprop=\"name\" role=\"menuitem\">\n                        <a class=\"jss360\" href=\"https://www.facebook.com/techstars\" target=\"blank\" itemprop=\"url\" title=\"Facebook\">\n                          <svg class=\"jss99 jss2014\" focusable=\"false\" viewBox=\"0 0 34 34\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"FacebookIcon\">\n                            <path d=\"M18,0 C19.1045695,0 20,0.8954305 20,2 L20,18 C20,19.1045695 19.1045695,20 18,20 L13,20 L13,12.4705882 L15.5628969,12.4705882 L15.974062,9.64705882 L13,9.64705882 L13,8.44047059 C13,7.35811765 13.3053317,6.82352941 14.3390084,6.82352941 L14.3390084,6.82352941 L16,6.82352941 L16,4.12329412 C15.7079575,4.08470588 15.0912099,4 13.9249613,4 C11.4896728,4 10,5.26023529 10,8.13082353 L10,8.13082353 L10,9.64705882 L7,9.64705882 L7,12.4705882 L10,12.4705882 L10,20 L2,20 C0.8954305,20 0,19.1045695 0,18 L0,2 C0,0.8954305 0.8954305,0 2,0 L18,0 Z\"></path>\n                          </svg>\n                        </a>\n                      </li>\n                      <li class=\"jss361\" itemprop=\"name\" role=\"menuitem\">\n                        <a class=\"jss360\" href=\"https://www.linkedin.com/company/techstars/\" target=\"blank\" itemprop=\"url\" title=\"LinkedIn\">\n                          <svg class=\"jss99 jss2014\" focusable=\"false\" viewBox=\"0 0 34 34\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"LinkedInIcon\">\n                            <path d=\"M18,0 C19.1045695,0 20,0.8954305 20,2 L20,18 C20,19.1045695 19.1045695,20 18,20 L2,20 C0.8954305,20 5.32907052e-15,19.1045695 5.32907052e-15,18 L5.32907052e-15,2 C5.32907052e-15,0.8954305 0.8954305,0 2,0 L18,0 Z M6.93695271,7.36366181 L4.25043783,7.36366181 L4.25043783,16 L6.93695271,16 L6.93695271,7.36366181 Z M13.7770928,7.14893617 C12.4702627,7.14893617 11.5941856,7.8649916 11.2353765,8.543743 L11.2353765,8.543743 L11.1989492,8.543743 L11.1989492,7.36366181 L8.62171629,7.36366181 L8.62171629,16 L11.3064098,16 L11.3064098,11.7273236 C11.3064098,10.6009239 11.521331,9.5100084 12.9192294,9.5100084 C14.2970928,9.5100084 14.3153065,10.7983623 14.3153065,11.800112 L14.3153065,16 L17,16 L17,11.2632979 C17,8.93770997 16.497303,7.14893617 13.7770928,7.14893617 Z M5.56637478,3 C4.70122592,3 4,3.70058791 4,4.56403975 C4,5.4274916 4.70031524,6.12898936 5.56637478,6.12898936 C6.42970228,6.12898936 7.13183888,5.4274916 7.13183888,4.56403975 C7.13183888,3.70149776 6.42970228,3 5.56637478,3 Z\"></path>\n                          </svg>\n                        </a>\n                      </li>\n                      <li class=\"jss361\" itemprop=\"name\" role=\"menuitem\">\n                        <a class=\"jss360\" href=\"https://www.youtube.com/user/techstarstv\" target=\"blank\" itemprop=\"url\" title=\"Youtube\">\n                          <svg class=\"jss99 jss2014\" focusable=\"false\" viewBox=\"0 0 34 34\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"YoutubeIcon\">\n                            <path d=\"M10,2 C6.78,2 2.60066108,2.81038614 2.60066108,2.81038614 L2.59014423,2.82245893 C1.12358708,3.05805137 0,4.32386718 0,5.86329341 L0,10.4992455 L0,14.1351976 C0.00295634125,15.6554753 1.10407708,16.9470136 2.59765623,17.1835772 L2.60066108,17.1881049 C2.60066108,17.1881049 6.78,18 10,18 C13.22,18 17.3993392,17.1881049 17.3993392,17.1881049 C18.8961399,16.9505187 19.9984029,15.6571076 20,14.1367066 L20,10.5007545 L20,5.86329341 C19.9977815,4.34395277 18.896484,3.05156723 17.4023438,2.81491345 C17.3993392,2.81038614 13.22,2 10,2 Z M8,6.5 L14,10 L8,13.5 L8,6.5 Z\"></path>\n                          </svg>\n                        </a>\n                      </li>\n                      <li class=\"jss361\" itemprop=\"name\" role=\"menuitem\">\n                        <a class=\"jss360\" href=\"https://twitter.com/techstars\" target=\"blank\" itemprop=\"url\" title=\"Twitter\">\n                          <svg class=\"jss99 jss2014\" focusable=\"false\" viewBox=\"0 0 34 34\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"TwitterIcon\">\n                            <path d=\"M18,2.30926389e-14 C19.1045695,2.30926389e-14 20,0.8954305 20,2 L20,18 C20,19.1045695 19.1045695,20 18,20 L2,20 C0.8954305,20 1.24344979e-14,19.1045695 1.24344979e-14,18 L1.24344979e-14,2 C1.24344979e-14,0.8954305 0.8954305,2.30926389e-14 2,2.30926389e-14 L18,2.30926389e-14 Z M12.6924734,4.5 C11.1062267,4.5 9.82042998,5.74374083 9.82042998,7.27694164 C9.82042998,7.49455724 9.84627514,7.70696673 9.89473482,7.90948459 C7.50782662,7.79390885 5.39175416,6.68813006 3.9745779,5.00759619 C3.727972,5.41783804 3.58636206,5.89471816 3.58636206,6.4043968 C3.58636206,7.36752804 4.09303488,8.21768659 4.86354371,8.71539117 C4.39294643,8.70081405 3.94980962,8.57586729 3.56267067,8.36814331 L3.56267067,8.40302428 L3.56267067,8.40302428 C3.56267067,9.74880496 4.55232491,10.8712433 5.86665897,11.1258223 C5.62597592,11.1893369 5.37183185,11.2231767 5.10961117,11.2231767 C4.92492596,11.2231767 4.74454829,11.2054759 4.56955502,11.1737186 C4.93515634,12.2768943 5.99588477,13.0801978 7.25260567,13.1025841 C6.26995116,13.8475792 5.03153725,14.2916608 3.68543518,14.2916608 C3.45390562,14.2916608 3.22506827,14.2786455 3,14.2526149 C4.2712588,15.0403001 5.78050844,15.5 7.40283066,15.5 C12.6860121,15.5 15.5742087,11.2684699 15.5742087,7.59867954 C15.5742087,7.47841829 15.5715165,7.35867765 15.5661321,7.23945762 C16.1277259,6.84743717 16.6150148,6.35858299 17,5.80204932 C16.4847121,6.0233092 15.931195,6.17220408 15.3502173,6.23936296 C15.9435791,5.89575938 16.3985616,5.35172038 16.612861,4.70303848 C16.058267,5.02113209 15.4433676,5.25228359 14.7886235,5.37723035 C14.2647206,4.83735624 13.5184416,4.5 12.6924734,4.5 Z\"></path>\n                          </svg>\n                        </a>\n                      </li>\n                      <li class=\"jss361\" itemprop=\"name\" role=\"menuitem\">\n                        <a class=\"jss360\" href=\"https://www.instagram.com/techstars/\" target=\"blank\" itemprop=\"url\" title=\"Instagram\">\n                          <svg class=\"jss99 jss2014\" focusable=\"false\" viewBox=\"0 0 34 34\" aria-hidden=\"true\" role=\"presentation\" data-mui-test=\"InstagramIcon\">\n                            <path d=\"M14,0 C17.3137085,0 20,2.6862915 20,6 L20,14 C20,17.3137085 17.3137085,20 14,20 L6,20 C2.6862915,20 0,17.3137085 0,14 L0,6 C0,2.6862915 2.6862915,0 6,0 L14,0 Z M10,5 C7.2425,5 5,7.2425 5,10 C5,12.7575 7.2425,15 10,15 C12.7575,15 15,12.7575 15,10 C15,7.2425 12.7575,5 10,5 Z M16,3 C15.5,3 15,3.5 15,4 C15,4.5 15.5,5 16,5 C16.5,5 17,4.5 17,4 C17,3.5 16.5,3 16,3 Z M10,7 C8.34314575,7 7,8.34314575 7,10 C7,11.6568542 8.34314575,13 10,13 C11.6568542,13 13,11.6568542 13,10 C13,8.34314575 11.6568542,7 10,7 Z\"></path>\n                          </svg>\n                        </a>\n                      </li>\n                    </div>\n                  </div>\n                </div>\n              </div>\n            </div>\n          </header>\n        </div>\n      </div>\n    </div>\n  </div>\n</div>\n\n<script>\n  jQuery(document).ready(function ($) {\n    var $html = $('html');\n    var $root = $('.techstars-custom-part');\n    var $menu = $root.find('.js--menu');\n    var $menuOpen = $root.find('.js--open');\n    var $menuClose = $root.find('.js--close');\n\n    var $submenuButtons = $root.find('.js--submenu-buttons');\n    var $submenuOpen = $root.find('.js--submenu-open');\n    var $submenuItem = $root.find('.js--submenu-item');\n    var $submenuBack = $root.find('.js--submenu-back');\n    var $submenuLinks = $root.find('.js--submenu-links');\n    var $submenuSocial = $root.find('.js--submenu-social');\n\n    $menuOpen.click(function() {\n      $menu.show();\n      $html.css({ overflow: 'hidden' });\n    });\n\n    $menuClose.click(function() {\n      $menu.hide();\n      $html.css({ overflow: 'visible' });\n\n      setTimeout(function() {\n        $submenuItem.hide();\n        $submenuButtons\n          .add($submenuLinks)\n          .add($submenuSocial)\n          .show();\n      }, 10);\n    });\n\n\n    $submenuOpen.click(function() {\n      var $this = $(this);\n      var target = $this.attr('data-targ');\n      var $targetEl = $root.find('.js--submenu-item[data-targ=' + target + ']');\n\n      $targetEl.show();\n      $submenuButtons\n        .add($submenuLinks)\n        .add($submenuSocial)\n        .hide();\n    });\n\n    $submenuBack.click(function() {\n      $submenuItem.hide();\n      $submenuButtons\n        .add($submenuLinks)\n        .add($submenuSocial)\n        .show();\n    });\n  });\n</script>",
+                "scripts": [
+                    "{function initializeScript() {\n    var $html = $('html');\n    var $root = $('.techstars-custom-part');\n    var $menu = $root.find('.js--menu');\n    var $menuOpen = $root.find('.js--open');\n    var $menuClose = $root.find('.js--close');\n    var $submenuButtons = $root.find('.js--submenu-buttons');\n    var $submenuOpen = $root.find('.js--submenu-open');\n    var $submenuItem = $root.find('.js--submenu-item');\n    var $submenuBack = $root.find('.js--submenu-back');\n    var $submenuLinks = $root.find('.js--submenu-links');\n    var $submenuSocial = $root.find('.js--submenu-social');\n    $menuOpen.click(function () {\n        $menu.show();\n        $html.css({ overflow: 'hidden' });\n    });\n    $menuClose.click(function () {\n        $menu.hide();\n        $html.css({ overflow: 'visible' });\n        setTimeout(function () {\n            $submenuItem.hide();\n            $submenuButtons.add($submenuLinks).add($submenuSocial).show();\n        }, 10);\n    });\n    $submenuOpen.click(function () {\n        var $this = $(this);\n        var target = $this.attr('data-targ');\n        var $targetEl = $root.find('.js--submenu-item[data-targ=' + target + ']');\n        $targetEl.show();\n        $submenuButtons.add($submenuLinks).add($submenuSocial).hide();\n    });\n    $submenuBack.click(function () {\n        $submenuItem.hide();\n        $submenuButtons.add($submenuLinks).add($submenuSocial).show();\n    });\n}\ninitializeScript();}"
+                ],
+                "linkedScripts": []
+            }
+        },
+        "_sentryTraceData": "558cbf86ff5d46d5b42dbdc8c59caedc-33934478929be059-0",
+        "_sentryBaggage": "sentry-environment=production,sentry-release=89918f45d1f921ea02f9dab6c322912c13679d25,sentry-public_key=99c84790fa184cf49c16c34cd7113f75,sentry-trace_id=558cbf86ff5d46d5b42dbdc8c59caedc,sentry-org_id=129958,sentry-transaction=%2Fjobs,sentry-sampled=false,sentry-sample_rand=0.5631497803342383,sentry-sample_rate=0.033",
+        "protocol": "https:",
+        "host": "jobs.techstars.com",
+        "initialState": {
+            "advancedDesign": {
+                "initialized": false,
+                "isScriptLoaded": false
+            },
+            "allCompanies": {
+                "list": [],
+                "error": false,
+                "initialized": false
+            },
+            "companyDetails": {
+                "id": null,
+                "jobs": []
+            },
+            "introductionRequest": {
+                "visible": false,
+                "error": false,
+                "introductionSent": false,
+                "limit": -1,
+                "remaining": -1
+            },
+            "introductions": {
+                "error": false
+            },
+            "loading": {},
+            "api": {},
+            "companies": {
+                "found": [],
+                "total": 0,
+                "initialized": false,
+                "isLoading": false,
+                "isLazyLoading": false,
+                "isFilterLoading": false
+            },
+            "jobs": {
+                "found": [
+                    {
+                        "id": 74160412,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "other",
+                            "logoUrl": "https://cdn.getro.com/companies/58361f81-eff1-4d43-99ff-598464da41e6-1768399496",
+                            "topics": [],
+                            "name": "Novicap",
+                            "headCount": 3,
+                            "id": 2143,
+                            "industryTags": [
+                                "Business Development",
+                                "Factoring",
+                                "Finance",
+                                "Finance",
+                                "Financial Exchanges",
+                                "Financial Services",
+                                "Financial Software",
+                                "Financing",
+                                "Fintech",
+                                "Investment",
+                                "Invoice Factoring",
+                                "Lending and Investments",
+                                "Other Financial Services",
+                                "Payments",
+                                "Platform",
+                                "Professional Services",
+                                "Small and Medium Businesses"
+                            ],
+                            "slug": "novicap"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "Barcelona, Spain",
+                            "Catalonia, Spain",
+                            "Spain",
+                            "Europe"
+                        ],
+                        "createdAt": 1776092020,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "career_page",
+                        "title": "Associate Legal Counsel",
+                        "workMode": "on_site",
+                        "url": "https://novicap.jobs.personio.com/job/2556590",
+                        "skills": [
+                            "Legal Research",
+                            "Negotiation",
+                            "Dispute Resolution",
+                            "Corporate Laws",
+                            "Critical Thinking",
+                            "Quality Assurance",
+                            "Mentorship"
+                        ],
+                        "locationDetails": [
+                            {
+                                "name": "Barcelona, Spain",
+                                "areaType": "locality",
+                                "point": "POINT (2.1734035 41.38506389999999)"
+                            }
+                        ],
+                        "compensationOffersEquity": null,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "Barcelona, Spain"
+                        ],
+                        "hasDescription": true,
+                        "slug": "74160412-associate-legal-counsel",
+                        "seniority": "associate"
+                    },
+                    {
+                        "id": 74160411,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "other",
+                            "logoUrl": "https://cdn.getro.com/companies/58361f81-eff1-4d43-99ff-598464da41e6-1768399496",
+                            "topics": [],
+                            "name": "Novicap",
+                            "headCount": 3,
+                            "id": 2143,
+                            "industryTags": [
+                                "Business Development",
+                                "Factoring",
+                                "Finance",
+                                "Finance",
+                                "Financial Exchanges",
+                                "Financial Services",
+                                "Financial Software",
+                                "Financing",
+                                "Fintech",
+                                "Investment",
+                                "Invoice Factoring",
+                                "Lending and Investments",
+                                "Other Financial Services",
+                                "Payments",
+                                "Platform",
+                                "Professional Services",
+                                "Small and Medium Businesses"
+                            ],
+                            "slug": "novicap"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "Barcelona, Spain",
+                            "Catalonia, Spain",
+                            "Spain",
+                            "Europe"
+                        ],
+                        "createdAt": 1776092020,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "career_page",
+                        "title": "Data Scientist",
+                        "workMode": "on_site",
+                        "url": "https://novicap.jobs.personio.com/job/2471932",
+                        "skills": [
+                            "Data Analysis",
+                            "Machine Learning",
+                            "Cloud Computing",
+                            "Version Control",
+                            "Data Visualization",
+                            "Credit Risk",
+                            "Fraud Prevention And Detection"
+                        ],
+                        "locationDetails": [
+                            {
+                                "name": "Barcelona, Spain",
+                                "areaType": "locality",
+                                "point": "POINT (2.1734035 41.38506389999999)"
+                            }
+                        ],
+                        "compensationOffersEquity": null,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "Barcelona, Spain"
+                        ],
+                        "hasDescription": true,
+                        "slug": "74160411-data-scientist",
+                        "seniority": "mid_senior"
+                    },
+                    {
+                        "id": 74160413,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "other",
+                            "logoUrl": "https://cdn.getro.com/companies/58361f81-eff1-4d43-99ff-598464da41e6-1768399496",
+                            "topics": [],
+                            "name": "Novicap",
+                            "headCount": 3,
+                            "id": 2143,
+                            "industryTags": [
+                                "Business Development",
+                                "Factoring",
+                                "Finance",
+                                "Finance",
+                                "Financial Exchanges",
+                                "Financial Services",
+                                "Financial Software",
+                                "Financing",
+                                "Fintech",
+                                "Investment",
+                                "Invoice Factoring",
+                                "Lending and Investments",
+                                "Other Financial Services",
+                                "Payments",
+                                "Platform",
+                                "Professional Services",
+                                "Small and Medium Businesses"
+                            ],
+                            "slug": "novicap"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "Barcelona, Spain",
+                            "Catalonia, Spain",
+                            "Spain",
+                            "Europe"
+                        ],
+                        "createdAt": 1776092020,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "career_page",
+                        "title": "IT & Office Infrastructure Specialist",
+                        "workMode": "on_site",
+                        "url": "https://novicap.jobs.personio.com/job/2151339",
+                        "skills": [
+                            "Device Management",
+                            "Help Desk Support",
+                            "Scripting",
+                            "Automation",
+                            "Cyber Security",
+                            "Network Administration",
+                            "Mac OS"
+                        ],
+                        "locationDetails": [
+                            {
+                                "name": "Barcelona, Spain",
+                                "areaType": "locality",
+                                "point": "POINT (2.1734035 41.38506389999999)"
+                            }
+                        ],
+                        "compensationOffersEquity": null,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "Barcelona, Spain"
+                        ],
+                        "hasDescription": true,
+                        "slug": "74160413-it-office-infrastructure-specialist",
+                        "seniority": "associate"
+                    },
+                    {
+                        "id": 74160410,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "other",
+                            "logoUrl": "https://cdn.getro.com/companies/58361f81-eff1-4d43-99ff-598464da41e6-1768399496",
+                            "topics": [],
+                            "name": "Novicap",
+                            "headCount": 3,
+                            "id": 2143,
+                            "industryTags": [
+                                "Business Development",
+                                "Factoring",
+                                "Finance",
+                                "Finance",
+                                "Financial Exchanges",
+                                "Financial Services",
+                                "Financial Software",
+                                "Financing",
+                                "Fintech",
+                                "Investment",
+                                "Invoice Factoring",
+                                "Lending and Investments",
+                                "Other Financial Services",
+                                "Payments",
+                                "Platform",
+                                "Professional Services",
+                                "Small and Medium Businesses"
+                            ],
+                            "slug": "novicap"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "Madrid, Spain",
+                            "Community of Madrid, Spain",
+                            "Spain",
+                            "Europe",
+                            "Barcelona, Spain",
+                            "Catalonia, Spain"
+                        ],
+                        "createdAt": 1776092019,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "career_page",
+                        "title": "Account Executive - Customer Acquisition",
+                        "workMode": "on_site",
+                        "url": "https://novicap.jobs.personio.com/job/2458718",
+                        "skills": [
+                            "Financial Analysis",
+                            "Customer Relationship Management",
+                            "Negotiation",
+                            "Risk Analysis",
+                            "Upselling",
+                            "Market Research",
+                            "Working Capital"
+                        ],
+                        "locationDetails": [
+                            {
+                                "name": "Madrid, Spain",
+                                "areaType": "locality",
+                                "point": "POINT (-3.7037902 40.4167754)"
+                            },
+                            {
+                                "name": "Barcelona, Spain",
+                                "areaType": "locality",
+                                "point": "POINT (2.1734035 41.38506389999999)"
+                            }
+                        ],
+                        "compensationOffersEquity": null,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "Madrid, Spain",
+                            "Barcelona, Spain"
+                        ],
+                        "hasDescription": true,
+                        "slug": "74160410-account-executive-customer-acquisition",
+                        "seniority": "mid_senior"
+                    },
+                    {
+                        "id": 74160409,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "other",
+                            "logoUrl": "https://cdn.getro.com/companies/58361f81-eff1-4d43-99ff-598464da41e6-1768399496",
+                            "topics": [],
+                            "name": "Novicap",
+                            "headCount": 3,
+                            "id": 2143,
+                            "industryTags": [
+                                "Business Development",
+                                "Factoring",
+                                "Finance",
+                                "Finance",
+                                "Financial Exchanges",
+                                "Financial Services",
+                                "Financial Software",
+                                "Financing",
+                                "Fintech",
+                                "Investment",
+                                "Invoice Factoring",
+                                "Lending and Investments",
+                                "Other Financial Services",
+                                "Payments",
+                                "Platform",
+                                "Professional Services",
+                                "Small and Medium Businesses"
+                            ],
+                            "slug": "novicap"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "Barcelona, Spain",
+                            "Catalonia, Spain",
+                            "Spain",
+                            "Europe"
+                        ],
+                        "createdAt": 1776092018,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "career_page",
+                        "title": "Compliance Specialist",
+                        "workMode": "on_site",
+                        "url": "https://novicap.jobs.personio.com/job/2542214",
+                        "skills": [
+                            "Anti Money Laundering",
+                            "Training And Development",
+                            "Audit Management"
+                        ],
+                        "locationDetails": [
+                            {
+                                "name": "Barcelona, Spain",
+                                "areaType": "locality",
+                                "point": "POINT (2.1734035 41.38506389999999)"
+                            }
+                        ],
+                        "compensationOffersEquity": null,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "Barcelona, Spain"
+                        ],
+                        "hasDescription": true,
+                        "slug": "74160409-compliance-specialist",
+                        "seniority": "mid_senior"
+                    },
+                    {
+                        "id": 74160408,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "other",
+                            "logoUrl": "https://cdn.getro.com/companies/58361f81-eff1-4d43-99ff-598464da41e6-1768399496",
+                            "topics": [],
+                            "name": "Novicap",
+                            "headCount": 3,
+                            "id": 2143,
+                            "industryTags": [
+                                "Business Development",
+                                "Factoring",
+                                "Finance",
+                                "Finance",
+                                "Financial Exchanges",
+                                "Financial Services",
+                                "Financial Software",
+                                "Financing",
+                                "Fintech",
+                                "Investment",
+                                "Invoice Factoring",
+                                "Lending and Investments",
+                                "Other Financial Services",
+                                "Payments",
+                                "Platform",
+                                "Professional Services",
+                                "Small and Medium Businesses"
+                            ],
+                            "slug": "novicap"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "Madrid, Spain",
+                            "Community of Madrid, Spain",
+                            "Spain",
+                            "Europe",
+                            "Barcelona, Spain",
+                            "Catalonia, Spain"
+                        ],
+                        "createdAt": 1776092017,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "career_page",
+                        "title": "Debt Collection Specialist",
+                        "workMode": "on_site",
+                        "url": "https://novicap.jobs.personio.com/job/2565562",
+                        "skills": [
+                            "Negotiation",
+                            "IT Portfolio Management",
+                            "Problem Solving"
+                        ],
+                        "locationDetails": [
+                            {
+                                "name": "Madrid, Spain",
+                                "areaType": "locality",
+                                "point": "POINT (-3.7037902 40.4167754)"
+                            },
+                            {
+                                "name": "Barcelona, Spain",
+                                "areaType": "locality",
+                                "point": "POINT (2.1734035 41.38506389999999)"
+                            }
+                        ],
+                        "compensationOffersEquity": null,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "Madrid, Spain",
+                            "Barcelona, Spain"
+                        ],
+                        "hasDescription": true,
+                        "slug": "74160408-debt-collection-specialist",
+                        "seniority": "mid_senior"
+                    },
+                    {
+                        "id": 74124090,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "seed",
+                            "logoUrl": "https://cdn.getro.com/companies/7e30e502-ff74-4119-a150-1f550ae73225-1760923931",
+                            "topics": [],
+                            "name": "Kumulus",
+                            "headCount": 2,
+                            "id": 67058,
+                            "industryTags": [
+                                "Africa",
+                                "Business/Productivity Software",
+                                "Cleantech",
+                                "Consulting",
+                                "Electrical Equipment",
+                                "Health",
+                                "MENA",
+                                "Natural Resources",
+                                "ONG",
+                                "Other Consumer Durables",
+                                "Renewable Energy Semiconductor Manufacturing",
+                                "Renewables & Environment",
+                                "Services",
+                                "Sustainability",
+                                "Sustainability",
+                                "Water",
+                                "Water Utilities"
+                            ],
+                            "slug": "kumulus-2"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "Paris, France",
+                            "Île-de-France, France",
+                            "France"
+                        ],
+                        "createdAt": 1776069407,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "career_page",
+                        "title": "Business Development Intern",
+                        "workMode": "on_site",
+                        "url": "https://www.kumuluswater.com/careers/business-development-intern-paris",
+                        "skills": [
+                            "New Business Development",
+                            "Account Management",
+                            "Go-to-Market Strategy",
+                            "Market Research",
+                            "News Reporting"
+                        ],
+                        "locationDetails": [
+                            {
+                                "name": "Paris, France",
+                                "areaType": "locality",
+                                "point": "POINT (2.3522219 48.85661400000001)"
+                            }
+                        ],
+                        "compensationOffersEquity": null,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "Paris, France"
+                        ],
+                        "hasDescription": true,
+                        "slug": "74124090-business-development-intern",
+                        "seniority": null
+                    },
+                    {
+                        "id": 74124089,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "seed",
+                            "logoUrl": "https://cdn.getro.com/companies/7e30e502-ff74-4119-a150-1f550ae73225-1760923931",
+                            "topics": [],
+                            "name": "Kumulus",
+                            "headCount": 2,
+                            "id": 67058,
+                            "industryTags": [
+                                "Africa",
+                                "Business/Productivity Software",
+                                "Cleantech",
+                                "Consulting",
+                                "Electrical Equipment",
+                                "Health",
+                                "MENA",
+                                "Natural Resources",
+                                "ONG",
+                                "Other Consumer Durables",
+                                "Renewable Energy Semiconductor Manufacturing",
+                                "Renewables & Environment",
+                                "Services",
+                                "Sustainability",
+                                "Sustainability",
+                                "Water",
+                                "Water Utilities"
+                            ],
+                            "slug": "kumulus-2"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "Paris, France",
+                            "Île-de-France, France",
+                            "France"
+                        ],
+                        "createdAt": 1776069406,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "career_page",
+                        "title": "CEO Right-Hand Intern",
+                        "workMode": "on_site",
+                        "url": "https://www.kumuluswater.com/careers/ceo-right-hand-intern",
+                        "skills": [
+                            "Accounting & Finance",
+                            "News Reporting",
+                            "Grants Management System",
+                            "Go-to-Market Strategy",
+                            "Market Analysis"
+                        ],
+                        "locationDetails": [
+                            {
+                                "name": "Paris, France",
+                                "areaType": "locality",
+                                "point": "POINT (2.3522219 48.85661400000001)"
+                            }
+                        ],
+                        "compensationOffersEquity": null,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "Paris, France"
+                        ],
+                        "hasDescription": true,
+                        "slug": "74124089-ceo-right-hand-intern",
+                        "seniority": "internship"
+                    },
+                    {
+                        "id": 74124088,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "seed",
+                            "logoUrl": "https://cdn.getro.com/companies/7e30e502-ff74-4119-a150-1f550ae73225-1760923931",
+                            "topics": [],
+                            "name": "Kumulus",
+                            "headCount": 2,
+                            "id": 67058,
+                            "industryTags": [
+                                "Africa",
+                                "Business/Productivity Software",
+                                "Cleantech",
+                                "Consulting",
+                                "Electrical Equipment",
+                                "Health",
+                                "MENA",
+                                "Natural Resources",
+                                "ONG",
+                                "Other Consumer Durables",
+                                "Renewable Energy Semiconductor Manufacturing",
+                                "Renewables & Environment",
+                                "Services",
+                                "Sustainability",
+                                "Sustainability",
+                                "Water",
+                                "Water Utilities"
+                            ],
+                            "slug": "kumulus-2"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "Paris, France",
+                            "Île-de-France, France",
+                            "France",
+                            "Paris, TX, USA",
+                            "Lamar County, TX, USA",
+                            "Texas, USA",
+                            "United States",
+                            "North America",
+                            "Tunisia",
+                            "Africa"
+                        ],
+                        "createdAt": 1776069405,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "career_page",
+                        "title": "Electronics and Embedded Systems Design Engineer",
+                        "workMode": "on_site",
+                        "url": "https://www.kumuluswater.com/careers/electronics-and-embedded-systems-design-engineer",
+                        "skills": [
+                            "Embedded Systems",
+                            "Electronic Circuit Design",
+                            "Data Validation",
+                            "Systems Development"
+                        ],
+                        "locationDetails": [
+                            {
+                                "name": "Paris, France",
+                                "areaType": "locality",
+                                "point": "POINT (2.3522219 48.85661400000001)"
+                            },
+                            {
+                                "name": "Paris, TX, USA",
+                                "areaType": "locality",
+                                "point": "POINT (-95.55551299999999 33.6609389)"
+                            },
+                            {
+                                "name": "Tunisia",
+                                "areaType": "country",
+                                "point": "POINT (9.537499 33.886917)"
+                            }
+                        ],
+                        "compensationOffersEquity": null,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "Paris, France",
+                            "Paris, TX, USA",
+                            "Tunisia"
+                        ],
+                        "hasDescription": true,
+                        "slug": "74124088-electronics-and-embedded-systems-design-engineer",
+                        "seniority": "mid_senior"
+                    },
+                    {
+                        "id": 74124087,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "seed",
+                            "logoUrl": "https://cdn.getro.com/companies/7e30e502-ff74-4119-a150-1f550ae73225-1760923931",
+                            "topics": [],
+                            "name": "Kumulus",
+                            "headCount": 2,
+                            "id": 67058,
+                            "industryTags": [
+                                "Africa",
+                                "Business/Productivity Software",
+                                "Cleantech",
+                                "Consulting",
+                                "Electrical Equipment",
+                                "Health",
+                                "MENA",
+                                "Natural Resources",
+                                "ONG",
+                                "Other Consumer Durables",
+                                "Renewable Energy Semiconductor Manufacturing",
+                                "Renewables & Environment",
+                                "Services",
+                                "Sustainability",
+                                "Sustainability",
+                                "Water",
+                                "Water Utilities"
+                            ],
+                            "slug": "kumulus-2"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "Paris, France",
+                            "Île-de-France, France",
+                            "France",
+                            "Tunisia",
+                            "Africa"
+                        ],
+                        "createdAt": 1776069403,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "career_page",
+                        "title": "Chef de projet développement produit",
+                        "workMode": "on_site",
+                        "url": "https://www.kumuluswater.com/careers/chef-de-projet-developpement-produit",
+                        "skills": [
+                            "Project Management",
+                            "New Product Development",
+                            "Team Management",
+                            "Budget Process",
+                            "Stakeholder Engagement"
+                        ],
+                        "locationDetails": [
+                            {
+                                "name": "Paris, France",
+                                "areaType": "locality",
+                                "point": "POINT (2.3522219 48.85661400000001)"
+                            },
+                            {
+                                "name": "Tunisia",
+                                "areaType": "country",
+                                "point": "POINT (9.537499 33.886917)"
+                            }
+                        ],
+                        "compensationOffersEquity": null,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "Paris, France",
+                            "Tunisia"
+                        ],
+                        "hasDescription": true,
+                        "slug": "74124087-chef-de-projet-developpement-produit",
+                        "seniority": "mid_senior"
+                    },
+                    {
+                        "id": 74120477,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "pre_seed",
+                            "logoUrl": "https://cdn.getro.com/companies/d24d2607-da19-410e-b47d-13a44ea41c7e-1762825109",
+                            "topics": [],
+                            "name": "heva",
+                            "headCount": 2,
+                            "id": 1614951,
+                            "industryTags": [
+                                "Software"
+                            ],
+                            "slug": "heva-2"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [],
+                        "createdAt": 1776056255,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "manual",
+                        "title": "Customer QA Specialist - Santo Domingo DR",
+                        "workMode": "on_site",
+                        "url": "https://heva.notion.site/?v=2444d306509081549b3c000c21684e85&p=32e4d30650908106bb82c2c4dca2e0f6&pm=s",
+                        "skills": [],
+                        "locationDetails": [],
+                        "compensationOffersEquity": false,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [],
+                        "hasDescription": false,
+                        "slug": "74120477-customer-qa-specialist-santo-domingo-dr",
+                        "seniority": null
+                    },
+                    {
+                        "id": 74120446,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "pre_seed",
+                            "logoUrl": "https://cdn.getro.com/companies/d24d2607-da19-410e-b47d-13a44ea41c7e-1762825109",
+                            "topics": [],
+                            "name": "heva",
+                            "headCount": 2,
+                            "id": 1614951,
+                            "industryTags": [
+                                "Software"
+                            ],
+                            "slug": "heva-2"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "Tijuana, Baja California, Mexico",
+                            "Baja California, Mexico",
+                            "Mexico"
+                        ],
+                        "createdAt": 1776056217,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "manual",
+                        "title": "Customer Success Associate - Tijuana MX",
+                        "workMode": "on_site",
+                        "url": "https://heva.notion.site/?v=2444d306509081549b3c000c21684e85&p=28a4d30650908036a111ee12c886a88f&pm=s",
+                        "skills": [],
+                        "locationDetails": [
+                            {
+                                "name": "Tijuana, Baja California, Mexico",
+                                "areaType": "locality",
+                                "point": "POINT (-117.0382471 32.5149469)"
+                            }
+                        ],
+                        "compensationOffersEquity": false,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "Tijuana, Baja California, Mexico"
+                        ],
+                        "hasDescription": false,
+                        "slug": "74120446-customer-success-associate-tijuana-mx",
+                        "seniority": null
+                    },
+                    {
+                        "id": 74120232,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "other",
+                            "logoUrl": "https://cdn.getro.com/companies/d471f6db-dfe2-4c02-878f-6c6677171079-1769219004",
+                            "topics": [],
+                            "name": "BallBox",
+                            "headCount": 2,
+                            "id": 29999,
+                            "industryTags": [
+                                "Commerce and Shopping",
+                                "Commerce and Shopping",
+                                "Logistics",
+                                "Media and Information Services (B2B)",
+                                "Other Hardware",
+                                "Other Services (B2C Non-Financial)",
+                                "Retail",
+                                "Retail"
+                            ],
+                            "slug": "ballbox"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "cocoa, fl, usa",
+                            "Brevard County, FL, USA",
+                            "Florida, USA",
+                            "United States",
+                            "North America"
+                        ],
+                        "createdAt": 1776055563,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "manual",
+                        "title": "Locker System & Package Room Maintenance Associate",
+                        "workMode": "on_site",
+                        "url": "https://www.glassdoor.co.in/partner/jobListing.htm?pos=101&ao=1136043&s=21&guid=0000019d8528ac4f90d5f29f0114434b&src=GD_JOB_AD&t=ESR&vt=w&ea=1&cs=1_514a7fc6&cb=1776055528751&jobListingId=1010070539710&jrtk=5-yul1-0-1jm2ihb68lje0800-c4ecc48ca36a902a&rdserp=true",
+                        "skills": [],
+                        "locationDetails": [
+                            {
+                                "name": "cocoa, fl, usa",
+                                "areaType": "locality",
+                                "point": "POINT (-80.7419984 28.38611590000001)"
+                            }
+                        ],
+                        "compensationOffersEquity": null,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "cocoa, fl, usa"
+                        ],
+                        "hasDescription": false,
+                        "slug": "74120232-locker-system-package-room-maintenance-associate",
+                        "seniority": null
+                    },
+                    {
+                        "id": 74099329,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "other",
+                            "logoUrl": "https://cdn.getro.com/companies/1b504a63-dff4-4a72-9fec-4f6ef54f8a7a-1761875075",
+                            "topics": [],
+                            "name": "Pack",
+                            "headCount": 4,
+                            "id": 1724240,
+                            "industryTags": [
+                                "Administrative Services",
+                                "Assessment",
+                                "Biotechnology",
+                                "Coaching",
+                                "Consulting",
+                                "Diversity & Inclusion",
+                                "Education",
+                                "Educational Software",
+                                "Education and Training Services (B2B)",
+                                "Employee Retention",
+                                "Employee Satisfaction",
+                                "Growth",
+                                "HR",
+                                "HR and Recruiting",
+                                "HRTech",
+                                "Human Resources",
+                                "Human Resources Services",
+                                "Innovation",
+                                "Learning",
+                                "Mentor",
+                                "Mentoring",
+                                "Neuroscience",
+                                "Personal Development",
+                                "Platform",
+                                "Professional Development",
+                                "Science and Engineering",
+                                "Software",
+                                "Startup",
+                                "Talent Management",
+                                "Technology",
+                                "Training"
+                            ],
+                            "slug": "pack-2-c634742f-d87d-4114-8745-7752e86dd610"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": 6750000,
+                        "searchableLocations": [],
+                        "createdAt": 1776014967,
+                        "weight": 0,
+                        "compensationAmountMinCents": 4500000,
+                        "source": "career_page",
+                        "title": "Pre Sales",
+                        "workMode": "on_site",
+                        "url": "https://packworkspace.notion.site/Pre-Sales-337167987ac6805eaef8eccb4109292a?pvs=25",
+                        "skills": [
+                            "Presales",
+                            "Consumer Engagement"
+                        ],
+                        "locationDetails": [],
+                        "compensationOffersEquity": false,
+                        "compensationCurrency": "EUR",
+                        "compensationPeriod": "year",
+                        "locations": [],
+                        "hasDescription": true,
+                        "slug": "74099329-pre-sales",
+                        "seniority": "mid_senior"
+                    },
+                    {
+                        "id": 74087908,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "other",
+                            "logoUrl": "https://cdn.getro.com/companies/2fe36032-f403-4d9a-8f0f-2bac338032f8-1762824985",
+                            "topics": [],
+                            "name": "CoachCorner",
+                            "headCount": 1,
+                            "id": 1614967,
+                            "industryTags": [
+                                "Administrative Services",
+                                "Business Process Automation (BPA)",
+                                "Business/Productivity Software",
+                                "Collaboration",
+                                "Corporate Training",
+                                "Coworking",
+                                "Education",
+                                "Hardware",
+                                "HR and Recruiting",
+                                "Human Capital Services",
+                                "Management Consulting",
+                                "Productivity Tools",
+                                "Professional Services",
+                                "Project Management",
+                                "Real Estate",
+                                "Remote Sensing",
+                                "Software"
+                            ],
+                            "slug": "coachcorner-2"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "United States",
+                            "North America",
+                            "Texas, USA",
+                            "Carrollton, TX, USA",
+                            "Dallas County, TX, USA"
+                        ],
+                        "createdAt": 1776000661,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "career_page",
+                        "title": "Children’s sports and PE coach",
+                        "workMode": "on_site",
+                        "url": "https://coachcorner.io/job/kidokinetics-carrollton-tx-75010-3-childrens-sports-and-pe-coach/",
+                        "skills": [],
+                        "locationDetails": [
+                            {
+                                "name": "United States",
+                                "areaType": "country",
+                                "point": "POINT (-95.712891 37.09024)"
+                            },
+                            {
+                                "name": "Texas, USA",
+                                "areaType": "administrative_area_level_1",
+                                "point": "POINT (-99.9018131 31.9685988)"
+                            },
+                            {
+                                "name": "Carrollton, TX, USA",
+                                "areaType": "locality",
+                                "point": "POINT (-96.8899636 32.9756415)"
+                            }
+                        ],
+                        "compensationOffersEquity": null,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "United States",
+                            "Texas, USA",
+                            "Carrollton, TX, USA"
+                        ],
+                        "hasDescription": false,
+                        "slug": "74087908-children-s-sports-and-pe-coach",
+                        "seniority": null
+                    },
+                    {
+                        "id": 74087656,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "other",
+                            "logoUrl": "https://cdn.getro.com/companies/202321a6-c1c9-4b49-ba6b-1ea9316d1cdb-1760837922",
+                            "topics": [],
+                            "name": "Unifize",
+                            "headCount": 2,
+                            "id": 16162,
+                            "industryTags": [
+                                "Aerospace & Defense",
+                                "AS9100",
+                                "Automotive",
+                                "Biotechnology",
+                                "Business And Industrial",
+                                "Business/Productivity Software",
+                                "Cloud",
+                                "Cloud Computing",
+                                "Cosmetics",
+                                "Data Management",
+                                "Document Management",
+                                "Electronics",
+                                "Food & Beverage",
+                                "Human Resources Hr",
+                                "Internet Services",
+                                "ISO 13485",
+                                "Life Science",
+                                "Life Sciences",
+                                "Logistics",
+                                "Machinery",
+                                "Manufacturing",
+                                "Manufacturing Execution System",
+                                "Medical Devices",
+                                "MES",
+                                "Mobile App",
+                                "Nutritional Supplements",
+                                "Pharmaceuticals",
+                                "Platform",
+                                "PLM",
+                                "Quality Management",
+                                "Quality Management System",
+                                "Risk Management",
+                                "SaaS",
+                                "Science and Engineering",
+                                "Software",
+                                "Software",
+                                "Software Development",
+                                "Supplier Management",
+                                "Technology",
+                                "Training Management"
+                            ],
+                            "slug": "unifize"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "Bengaluru, Karnataka, India",
+                            "Bangalore Urban, Karnataka, India",
+                            "Karnataka, India",
+                            "India"
+                        ],
+                        "createdAt": 1775999676,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "career_page",
+                        "title": "Content Producer Lead",
+                        "workMode": "on_site",
+                        "url": "https://apply.workable.com/unifize/j/2A1367AEE7",
+                        "skills": [
+                            "Content Creation",
+                            "Editing",
+                            "Podcast Producer",
+                            "Visual Design",
+                            "Software Project Management"
+                        ],
+                        "locationDetails": [
+                            {
+                                "name": "Bengaluru, Karnataka, India",
+                                "areaType": "locality",
+                                "point": "POINT (77.5945627 12.9715987)"
+                            }
+                        ],
+                        "compensationOffersEquity": null,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "Bengaluru, Karnataka, India"
+                        ],
+                        "hasDescription": true,
+                        "slug": "74087656-content-producer-lead",
+                        "seniority": "mid_senior"
+                    },
+                    {
+                        "id": 74086955,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "other",
+                            "logoUrl": "https://cdn.getro.com/companies/61ea4eb7-b39d-4b58-8ae9-3cf4dfa72c1b-1770428920",
+                            "topics": [
+                                "B2B",
+                                "Computer vision",
+                                "Software"
+                            ],
+                            "name": "Sees.ai",
+                            "headCount": 2,
+                            "id": 17318,
+                            "industryTags": [
+                                "Artificial Intelligence",
+                                "Artificial Intelligence (AI)",
+                                "Autonomous Vehicles",
+                                "Business/Productivity Software",
+                                "Computer Vision",
+                                "Consumer Electronics",
+                                "Consumer Goods",
+                                "Data & Analytics",
+                                "Drones",
+                                "Embedded Systems",
+                                "Hardware",
+                                "Industrial Automation",
+                                "Manufacturing",
+                                "Other Commercial Services",
+                                "Other Hardware",
+                                "Robotics",
+                                "SaaS",
+                                "Science and Engineering",
+                                "Software",
+                                "Software",
+                                "Software Development",
+                                "UAV"
+                            ],
+                            "slug": "sees-ai"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "chichester, uk",
+                            "Chichester, UK",
+                            "West Sussex, UK",
+                            "England, UK",
+                            "United Kingdom",
+                            "Europe"
+                        ],
+                        "createdAt": 1775995351,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "career_page",
+                        "title": "Field Operations Specialist - Autonomous Drones",
+                        "workMode": "on_site",
+                        "url": "https://sees.zohorecruit.eu/jobs/Careers/64542000002533039/Field-Operations-Specialist---Autonomous-Drones?source=CareerSite",
+                        "skills": [
+                            "Mission Planning",
+                            "Logistics Management",
+                            "Data Analysis",
+                            "Safety Standards",
+                            "Technical Communication",
+                            "Problem Solving",
+                            "Software Systems",
+                            "Project Collaboration"
+                        ],
+                        "locationDetails": [
+                            {
+                                "name": "chichester, uk",
+                                "areaType": "locality",
+                                "point": "POINT (-0.774936 50.83761000000001)"
+                            }
+                        ],
+                        "compensationOffersEquity": null,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "chichester, uk"
+                        ],
+                        "hasDescription": true,
+                        "slug": "74086955-field-operations-specialist-autonomous-drones",
+                        "seniority": "entry_level"
+                    },
+                    {
+                        "id": 74085872,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "other",
+                            "logoUrl": "https://cdn.getro.com/companies/0c4847ad-657d-46c5-a11c-879bb581be34-1767404311",
+                            "topics": [],
+                            "name": "Rivalia Chemical Co.",
+                            "headCount": 1,
+                            "id": 88516,
+                            "industryTags": [
+                                "Cleantech",
+                                "Environmental Services (B2B)",
+                                "Manufacturing",
+                                "Mining",
+                                "Mining & Metals",
+                                "Mining Technology",
+                                "Natural Resources",
+                                "Precious Metals and Minerals Mining",
+                                "Sustainability"
+                            ],
+                            "slug": "rivalia-chemical-co"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "United States",
+                            "North America",
+                            "Massachusetts, USA",
+                            "Cambridge, MA, USA",
+                            "Middlesex County, MA, USA",
+                            "Carver, MA, USA",
+                            "Plymouth County, MA, USA"
+                        ],
+                        "createdAt": 1775992248,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "career_page",
+                        "title": "Forklift Operator - Bin Repair",
+                        "workMode": "on_site",
+                        "url": "https://www.linkedin.com/jobs/view/forklift-operator-bin-repair-at-ocean-spray-cranberries-4399449465",
+                        "skills": [
+                            "Forklift Operation",
+                            "Material Handling",
+                            "Inventory Management",
+                            "Quality Control",
+                            "House Cleaning"
+                        ],
+                        "locationDetails": [
+                            {
+                                "name": "United States",
+                                "areaType": "country",
+                                "point": "POINT (-95.712891 37.09024)"
+                            },
+                            {
+                                "name": "Massachusetts, USA",
+                                "areaType": "administrative_area_level_1",
+                                "point": "POINT (-71.3824374 42.40721070000001)"
+                            },
+                            {
+                                "name": "Cambridge, MA, USA",
+                                "areaType": "locality",
+                                "point": "POINT (-71.10973349999999 42.3736158)"
+                            },
+                            {
+                                "name": "Carver, MA, USA",
+                                "areaType": "locality",
+                                "point": "POINT (-70.7625376 41.8834363)"
+                            }
+                        ],
+                        "compensationOffersEquity": null,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "United States",
+                            "Massachusetts, USA",
+                            "Cambridge, MA, USA",
+                            "Carver, MA, USA"
+                        ],
+                        "hasDescription": true,
+                        "slug": "74085872-forklift-operator-bin-repair",
+                        "seniority": "entry_level"
+                    },
+                    {
+                        "id": 74085871,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "other",
+                            "logoUrl": "https://cdn.getro.com/companies/0c4847ad-657d-46c5-a11c-879bb581be34-1767404311",
+                            "topics": [],
+                            "name": "Rivalia Chemical Co.",
+                            "headCount": 1,
+                            "id": 88516,
+                            "industryTags": [
+                                "Cleantech",
+                                "Environmental Services (B2B)",
+                                "Manufacturing",
+                                "Mining",
+                                "Mining & Metals",
+                                "Mining Technology",
+                                "Natural Resources",
+                                "Precious Metals and Minerals Mining",
+                                "Sustainability"
+                            ],
+                            "slug": "rivalia-chemical-co"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": 3220,
+                        "searchableLocations": [
+                            "Kenosha, WI, USA",
+                            "Kenosha County, WI, USA",
+                            "Wisconsin, USA",
+                            "United States",
+                            "North America"
+                        ],
+                        "createdAt": 1775992247,
+                        "weight": 0,
+                        "compensationAmountMinCents": 2366,
+                        "source": "career_page",
+                        "title": "Join Ocean Spray as a Production Operator. Get a 3‑day weekend every other week. Work nights, earn more, and move up fast.",
+                        "workMode": "on_site",
+                        "url": "https://www.linkedin.com/jobs/view/join-ocean-spray-as-a-production-operator-get-a-3%E2%80%91day-weekend-every-other-week-work-nights-earn-more-and-move-up-fast-at-ocean-spray-cranberries-4394314668",
+                        "skills": [
+                            "Quality Assurance",
+                            "Forklift Operation",
+                            "House Cleaning",
+                            "Physical Stamina"
+                        ],
+                        "locationDetails": [
+                            {
+                                "name": "Kenosha, WI, USA",
+                                "areaType": "locality",
+                                "point": "POINT (-87.82118539999999 42.5847425)"
+                            }
+                        ],
+                        "compensationOffersEquity": false,
+                        "compensationCurrency": "USD",
+                        "compensationPeriod": "hour",
+                        "locations": [
+                            "Kenosha, WI, USA"
+                        ],
+                        "hasDescription": true,
+                        "slug": "74085871-join-ocean-spray-as-a-production-operator-get-a-3-day-weekend-every-other-week-work-nights-earn-more-and-move-up-fast",
+                        "seniority": "entry_level"
+                    },
+                    {
+                        "id": 74085868,
+                        "isDiscarded": false,
+                        "organization": {
+                            "stage": "other",
+                            "logoUrl": "https://cdn.getro.com/companies/0c4847ad-657d-46c5-a11c-879bb581be34-1767404311",
+                            "topics": [],
+                            "name": "Rivalia Chemical Co.",
+                            "headCount": 1,
+                            "id": 88516,
+                            "industryTags": [
+                                "Cleantech",
+                                "Environmental Services (B2B)",
+                                "Manufacturing",
+                                "Mining",
+                                "Mining & Metals",
+                                "Mining Technology",
+                                "Natural Resources",
+                                "Precious Metals and Minerals Mining",
+                                "Sustainability"
+                            ],
+                            "slug": "rivalia-chemical-co"
+                        },
+                        "featured": false,
+                        "compensationAmountMaxCents": null,
+                        "searchableLocations": [
+                            "Kenosha, WI, USA",
+                            "Kenosha County, WI, USA",
+                            "Wisconsin, USA",
+                            "United States",
+                            "North America"
+                        ],
+                        "createdAt": 1775992246,
+                        "weight": 0,
+                        "compensationAmountMinCents": null,
+                        "source": "career_page",
+                        "title": "Plant Training Coordinator",
+                        "workMode": "on_site",
+                        "url": "https://www.linkedin.com/jobs/view/plant-training-coordinator-at-ocean-spray-cranberries-4398542006",
+                        "skills": [
+                            "Workplace Safety",
+                            "Interpersonal Communications",
+                            "Team Leadership",
+                            "Process Improvements"
+                        ],
+                        "locationDetails": [
+                            {
+                                "name": "Kenosha, WI, USA",
+                                "areaType": "locality",
+                                "point": "POINT (-87.82118539999999 42.5847425)"
+                            }
+                        ],
+                        "compensationOffersEquity": null,
+                        "compensationCurrency": null,
+                        "compensationPeriod": "period_not_defined",
+                        "locations": [
+                            "Kenosha, WI, USA"
+                        ],
+                        "hasDescription": true,
+                        "slug": "74085868-plant-training-coordinator",
+                        "seniority": "mid_senior"
+                    }
+                ],
+                "currentJob": null,
+                "total": 8116,
+                "initialized": true,
+                "loading": false,
+                "isLazyLoading": false,
+                "isFilterLoading": false
+            },
+            "profile": {
+                "errors": {},
+                "updating": false
+            },
+            "user": {
+                "organizationLikeIds": [],
+                "organizationDiscardIds": [],
+                "jobLikeIds": [],
+                "jobDiscardIds": [],
+                "loading": false,
+                "loaded": false,
+                "showSignUpModal": false
+            },
+            "layout": {},
+            "router": {
+                "location": {
+                    "pathname": "",
+                    "search": "",
+                    "hash": "",
+                    "href": ""
+                }
+            },
+            "locationSuggestions": {
+                "term": "",
+                "suggestions": [],
+                "initialized": false,
+                "loading": false
+            },
+            "deleteAccount": {},
+            "page": {
+                "referrer": null,
+                "internalNav": false,
+                "history": []
+            },
+            "customFilters": {
+                "filters": [],
+                "initialized": false
+            },
+            "jobFunctions": null,
+            "allJobFunctions": null,
+            "jobAlert": {
+                "create": {
+                    "error": false,
+                    "success": false
+                },
+                "update": {
+                    "error": false,
+                    "success": false
+                },
+                "unsubscribe": {
+                    "error": false,
+                    "success": false
+                },
+                "jobAlert": {}
+            },
+            "jobApplication": {
+                "done": {},
+                "error": null,
+                "errorStatus": null
+            },
+            "talentNetworkOnboarding": {
+                "error": false,
+                "talentOnboarding": null
+            },
+            "filters": {
+                "industryTags": {
+                    "data": [],
+                    "error": false
+                },
+                "headCount": {
+                    "data": [],
+                    "error": false
+                },
+                "stage": {
+                    "data": [],
+                    "error": false
+                },
+                "loading": false,
+                "loaded": false
+            },
+            "network": {
+                "loading": false,
+                "loaded": false,
+                "allCompanies": [],
+                "scripts": [],
+                "hero": {
+                    "loading": false,
+                    "error": null,
+                    "counts": {
+                        "jobsCount": 0,
+                        "companiesCount": 0
+                    }
+                }
+            },
+            "companyOnboarding": {
+                "company": null,
+                "organizationId": null,
+                "logoUpload": {
+                    "logoUrl": null,
+                    "isUploading": false,
+                    "error": null
+                },
+                "careersPage": {
+                    "data": null,
+                    "isLoading": false,
+                    "error": null
+                },
+                "lookup": {
+                    "isLoading": false,
+                    "error": null,
+                    "notFound": false
+                },
+                "createOrFind": {
+                    "isLoading": false,
+                    "error": null
+                },
+                "update": {
+                    "isLoading": false,
+                    "error": null
+                }
+            }
+        }
+    },
+    "referrer": "https://jobs.techstars.com/companies",
+    "__N_SSP": true
+}
