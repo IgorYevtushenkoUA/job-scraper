@@ -1,0 +1,1196 @@
+{
+  "results": {
+    "jobs": [
+      {
+        "featured": false,
+        "compensation_amount_max_cents": null,
+        "searchable_locations": [
+          "Brazil",
+          "Mexico",
+          "Argentina"
+        ],
+        "created_at": 1604400650,
+        "weight": 0,
+        "compensation_amount_min_cents": null,
+        "source": "career_page",
+        "title": "Technical Product Support Engineer (Remote): AMER",
+        "work_mode": "on_site",
+        "url": "https://boards.greenhouse.io/telnyx54/jobs/4209300003",
+        "skills": [
+          "Voice Over IP",
+          "Sip Stack",
+          "Real-Time Transport Protocol",
+          "T.38",
+          "Linux",
+          "Wireshark",
+          "Postman",
+          "IIS Metabase",
+          "Graylog",
+          "JIRA"
+        ],
+        "location_details": [
+          {
+            "name": "Brazil",
+            "area_type": "country",
+            "point": "POINT (-51.92528 -14.235004)"
+          },
+          {
+            "name": "Mexico",
+            "area_type": "country",
+            "point": "POINT (-102.552784 23.634501)"
+          },
+          {
+            "name": "Argentina",
+            "area_type": "country",
+            "point": "POINT (-63.61667199999999 -38.416097)"
+          }
+        ],
+        "compensation_offers_equity": null,
+        "compensation_currency": null,
+        "compensation_period": "period_not_defined",
+        "organization": {
+          "stage": "seed",
+          "logo_url": "https://cdn.getro.com/companies/657ad0d1-bed5-4213-87b7-e077e52bf067-1768399928",
+          "topics": [],
+          "name": "telnyx",
+          "head_count": 4,
+          "id": 2607,
+          "industry_tags": [
+            "Business/Productivity Software",
+            "Carrier Grade Voice Services",
+            "Cloud",
+            "Communications API",
+            "Communications Infrastructure",
+            "Connectivity",
+            "Conversational AI",
+            "CPaaS",
+            "Developer APIs",
+            "Education",
+            "Enterprise Software",
+            "eSIM",
+            "Hardware",
+            "Information Security",
+            "Information Technology",
+            "Internet Services",
+            "IoT",
+            "Messaging",
+            "Messaging and Telecommunications",
+            "Mobile",
+            "PaaS",
+            "Platform",
+            "Programmable Network",
+            "Security",
+            "SIP Trunking",
+            "SMS",
+            "SMS API",
+            "Software",
+            "Software Development",
+            "Storage",
+            "Storage API",
+            "Technology",
+            "Technology And Computing",
+            "Telecom",
+            "Telecommunication",
+            "Telecommunications",
+            "Telephony Service",
+            "Voice AI",
+            "VoIP"
+          ],
+          "slug": "telnyx"
+        },
+        "locations": [
+          "Brazil",
+          "Mexico",
+          "Argentina"
+        ],
+        "has_description": true,
+        "slug": "2575885-technical-product-support-engineer-remote-amer",
+        "seniority": null,
+        "id": 2575885
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": null,
+        "searchable_locations": [
+          "Brazil",
+          "Mexico",
+          "Argentina"
+        ],
+        "created_at": 1603386002,
+        "weight": 0,
+        "compensation_amount_min_cents": null,
+        "source": "career_page",
+        "title": "VoIP Engineer - Remote",
+        "work_mode": "on_site",
+        "url": "https://boards.greenhouse.io/telnyx54/jobs/4159793003",
+        "skills": [
+          "TCP/IP",
+          "Telecommunications",
+          "Linux",
+          "Shell Script",
+          "Kamailio SIP Server",
+          "FreeSWITCH",
+          "Wireshark",
+          "Jenkins",
+          "Kubernetes"
+        ],
+        "location_details": [
+          {
+            "name": "Brazil",
+            "area_type": "country",
+            "point": "POINT (-51.92528 -14.235004)"
+          },
+          {
+            "name": "Mexico",
+            "area_type": "country",
+            "point": "POINT (-102.552784 23.634501)"
+          },
+          {
+            "name": "Argentina",
+            "area_type": "country",
+            "point": "POINT (-63.61667199999999 -38.416097)"
+          }
+        ],
+        "compensation_offers_equity": null,
+        "compensation_currency": null,
+        "compensation_period": "period_not_defined",
+        "organization": {
+          "stage": "seed",
+          "logo_url": "https://cdn.getro.com/companies/657ad0d1-bed5-4213-87b7-e077e52bf067-1768399928",
+          "topics": [],
+          "name": "telnyx",
+          "head_count": 4,
+          "id": 2607,
+          "industry_tags": [
+            "Business/Productivity Software",
+            "Carrier Grade Voice Services",
+            "Cloud",
+            "Communications API",
+            "Communications Infrastructure",
+            "Connectivity",
+            "Conversational AI",
+            "CPaaS",
+            "Developer APIs",
+            "Education",
+            "Enterprise Software",
+            "eSIM",
+            "Hardware",
+            "Information Security",
+            "Information Technology",
+            "Internet Services",
+            "IoT",
+            "Messaging",
+            "Messaging and Telecommunications",
+            "Mobile",
+            "PaaS",
+            "Platform",
+            "Programmable Network",
+            "Security",
+            "SIP Trunking",
+            "SMS",
+            "SMS API",
+            "Software",
+            "Software Development",
+            "Storage",
+            "Storage API",
+            "Technology",
+            "Technology And Computing",
+            "Telecom",
+            "Telecommunication",
+            "Telecommunications",
+            "Telephony Service",
+            "Voice AI",
+            "VoIP"
+          ],
+          "slug": "telnyx"
+        },
+        "locations": [
+          "Brazil",
+          "Mexico",
+          "Argentina"
+        ],
+        "has_description": true,
+        "slug": "2496439-voip-engineer-remote",
+        "seniority": "mid_senior",
+        "id": 2496439
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": null,
+        "searchable_locations": [
+          "Dublin, Ireland",
+          "Co. Dublin, Ireland",
+          "Ireland",
+          "Europe"
+        ],
+        "created_at": 1602250257,
+        "weight": 0,
+        "compensation_amount_min_cents": null,
+        "source": "career_page",
+        "title": "Php Developer",
+        "work_mode": "on_site",
+        "url": "https://offr.io/careers/php-developer/1",
+        "skills": [
+          "CakePHP",
+          "Web Development",
+          "Linux",
+          "MySQL",
+          "Github",
+          "JavaScript (Programming Language)",
+          "Model View Controller",
+          "Amazon Web Services",
+          "WebSocket",
+          "Node.Js"
+        ],
+        "location_details": [
+          {
+            "name": "Dublin, Ireland",
+            "area_type": "locality",
+            "point": "POINT (-6.2603097 53.3498053)"
+          }
+        ],
+        "compensation_offers_equity": null,
+        "compensation_currency": null,
+        "compensation_period": "period_not_defined",
+        "organization": {
+          "stage": "other",
+          "logo_url": "https://cdn.getro.com/companies/4d2698d2-f228-46a8-b124-3554f2eb6b72-1759973982",
+          "topics": [],
+          "name": "Offr",
+          "head_count": 1,
+          "id": 22245,
+          "industry_tags": [
+            "Real Estate"
+          ],
+          "slug": "offr"
+        },
+        "locations": [
+          "Dublin, Ireland"
+        ],
+        "has_description": true,
+        "slug": "2398445-php-developer",
+        "seniority": null,
+        "id": 2398445
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": null,
+        "searchable_locations": [
+          "Remote"
+        ],
+        "created_at": 1596982077,
+        "weight": 0,
+        "compensation_amount_min_cents": null,
+        "source": "career_page",
+        "title": "Customer Success Manager",
+        "work_mode": "remote",
+        "url": "https://segmentstream.com/careers/customer-success-manager",
+        "skills": [
+          "Google Analytics",
+          "Google Ads",
+          "Consulting",
+          "English Language"
+        ],
+        "location_details": [
+          {
+            "name": "Remote",
+            "area_type": "global",
+            "point": null
+          }
+        ],
+        "compensation_offers_equity": null,
+        "compensation_currency": null,
+        "compensation_period": "period_not_defined",
+        "organization": {
+          "stage": "seed",
+          "logo_url": "https://cdn.getro.com/companies/eb2b64e8-a1d9-4a9b-b028-1fb8f6aae87f-1761875355",
+          "topics": [],
+          "name": "SegmentStream",
+          "head_count": 2,
+          "id": 12912,
+          "industry_tags": [
+            "Information Technology"
+          ],
+          "slug": "segmentstream"
+        },
+        "locations": [
+          "Remote"
+        ],
+        "has_description": true,
+        "slug": "2048096-customer-success-manager",
+        "seniority": null,
+        "id": 2048096
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": null,
+        "searchable_locations": [],
+        "created_at": 1594202479,
+        "weight": 0,
+        "compensation_amount_min_cents": null,
+        "source": "career_page",
+        "title": "Customer Support Associate",
+        "work_mode": "on_site",
+        "url": "https://angel.co/company/storyxpress/jobs/893038-customer-support-associate",
+        "skills": [],
+        "location_details": [],
+        "compensation_offers_equity": null,
+        "compensation_currency": null,
+        "compensation_period": "period_not_defined",
+        "organization": {
+          "stage": "other",
+          "logo_url": "https://cdn.getro.com/companies/b479d501-8a55-4282-8e56-5f5e2cb07b48-1761269609",
+          "topics": [],
+          "name": "StoryXpress",
+          "head_count": 2,
+          "id": 4188,
+          "industry_tags": [
+            "Advertising",
+            "Advertising",
+            "Analytics",
+            "Application Software",
+            "Business And Industrial",
+            "Business/Productivity Software",
+            "CMS",
+            "Commerce and Shopping",
+            "Content and Publishing",
+            "Ecommerce",
+            "E-Commerce",
+            "Hosting",
+            "Marketing",
+            "Marketing Analytics",
+            "Marketing and Advertising",
+            "Media & Entertainment",
+            "Multimedia and Design Software",
+            "Product Videos",
+            "Retail",
+            "SaaS",
+            "Sales & Marketing",
+            "Software",
+            "Software Development",
+            "Video",
+            "Video Analytics",
+            "Video Creation",
+            "Video Editing",
+            "Video Marketing"
+          ],
+          "slug": "storyxpress"
+        },
+        "locations": [],
+        "has_description": false,
+        "slug": "1933066-customer-support-associate",
+        "seniority": null,
+        "id": 1933066
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": null,
+        "searchable_locations": [
+          "Remote"
+        ],
+        "created_at": 1593174158,
+        "weight": 0,
+        "compensation_amount_min_cents": null,
+        "source": "career_page",
+        "title": "Senior Software Engineer",
+        "work_mode": "remote",
+        "url": "https://segmentstream.com/careers/senior-software-engineer",
+        "skills": [
+          "TypeScript",
+          "Node.Js",
+          "React.js",
+          "DevOps",
+          "Kubernetes",
+          "Terraform",
+          "Distributed Computing",
+          "Data Streaming",
+          "Machine Learning"
+        ],
+        "location_details": [
+          {
+            "name": "Remote",
+            "area_type": "global",
+            "point": null
+          }
+        ],
+        "compensation_offers_equity": null,
+        "compensation_currency": null,
+        "compensation_period": "period_not_defined",
+        "organization": {
+          "stage": "seed",
+          "logo_url": "https://cdn.getro.com/companies/eb2b64e8-a1d9-4a9b-b028-1fb8f6aae87f-1761875355",
+          "topics": [],
+          "name": "SegmentStream",
+          "head_count": 2,
+          "id": 12912,
+          "industry_tags": [
+            "Information Technology"
+          ],
+          "slug": "segmentstream"
+        },
+        "locations": [
+          "Remote"
+        ],
+        "has_description": true,
+        "slug": "1903334-senior-software-engineer",
+        "seniority": null,
+        "id": 1903334
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": null,
+        "searchable_locations": [
+          "Remote"
+        ],
+        "created_at": 1593174154,
+        "weight": 0,
+        "compensation_amount_min_cents": null,
+        "source": "career_page",
+        "title": "Outbound SDR",
+        "work_mode": "remote",
+        "url": "https://segmentstream.com/careers/sales-development-representative",
+        "skills": [
+          "Email Marketing",
+          "Account Management",
+          "Web Scraping",
+          "Event Management"
+        ],
+        "location_details": [
+          {
+            "name": "Remote",
+            "area_type": "global",
+            "point": null
+          }
+        ],
+        "compensation_offers_equity": null,
+        "compensation_currency": null,
+        "compensation_period": "period_not_defined",
+        "organization": {
+          "stage": "seed",
+          "logo_url": "https://cdn.getro.com/companies/eb2b64e8-a1d9-4a9b-b028-1fb8f6aae87f-1761875355",
+          "topics": [],
+          "name": "SegmentStream",
+          "head_count": 2,
+          "id": 12912,
+          "industry_tags": [
+            "Information Technology"
+          ],
+          "slug": "segmentstream"
+        },
+        "locations": [
+          "Remote"
+        ],
+        "has_description": true,
+        "slug": "1903332-outbound-sdr",
+        "seniority": "entry_level",
+        "id": 1903332
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": null,
+        "searchable_locations": [
+          "Boston, MA, USA",
+          "Massachusetts, USA",
+          "United States",
+          "North America"
+        ],
+        "created_at": 1591188459,
+        "weight": 0,
+        "compensation_amount_min_cents": null,
+        "source": "career_page",
+        "title": "Customer Success Manager",
+        "work_mode": "on_site",
+        "url": "https://www.unrulysplats.com/careers/school-success-manager",
+        "skills": [],
+        "location_details": [
+          {
+            "name": "Boston, MA, USA",
+            "area_type": "locality",
+            "point": "POINT (-71.0588801 42.3600825)"
+          }
+        ],
+        "compensation_offers_equity": null,
+        "compensation_currency": null,
+        "compensation_period": "period_not_defined",
+        "organization": {
+          "stage": "seed",
+          "logo_url": "https://cdn.getro.com/companies/7732f8c0-7521-4d31-b75e-bb0a82ff5137-1761875316",
+          "topics": [],
+          "name": "Unruly Studios",
+          "head_count": 2,
+          "id": 11844,
+          "industry_tags": [
+            "Education",
+            "Primary/Secondary Education"
+          ],
+          "slug": "unruly-studios"
+        },
+        "locations": [
+          "Boston, MA, USA"
+        ],
+        "has_description": false,
+        "slug": "1756658-customer-success-manager",
+        "seniority": null,
+        "id": 1756658
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": 2000,
+        "searchable_locations": [
+          "United States",
+          "North America"
+        ],
+        "created_at": 1591022125,
+        "weight": 0,
+        "compensation_amount_min_cents": 2000,
+        "source": "career_page",
+        "title": "Campus Marketing Intern",
+        "work_mode": "on_site",
+        "url": "http://thecut.co/careers/campus-intern",
+        "skills": [
+          "Social Media",
+          "Event Planning",
+          "Creativity",
+          "Project Collaboration"
+        ],
+        "location_details": [
+          {
+            "name": "United States",
+            "area_type": "country",
+            "point": "POINT (-95.712891 37.09024)"
+          }
+        ],
+        "compensation_offers_equity": false,
+        "compensation_currency": "USD",
+        "compensation_period": "hour",
+        "organization": {
+          "stage": "seed",
+          "logo_url": "https://cdn.getro.com/companies/ad2a389a-4f4a-4eca-885b-75296e00ecde-1760665255",
+          "topics": [
+            "Computer vision",
+            "Customer acquisition",
+            "Digital marketing",
+            "E-Commerce",
+            "Machine Learning",
+            "Marketing",
+            "SaaS",
+            "Software"
+          ],
+          "name": "theCut",
+          "head_count": 2,
+          "id": 11355,
+          "industry_tags": [
+            "Consumer Services"
+          ],
+          "slug": "thecut"
+        },
+        "locations": [
+          "United States"
+        ],
+        "has_description": true,
+        "slug": "1722518-campus-marketing-intern",
+        "seniority": "internship",
+        "id": 1722518
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": null,
+        "searchable_locations": [
+          "Chicago, IL, USA",
+          "Cook County, IL, USA",
+          "Illinois, USA",
+          "United States",
+          "North America"
+        ],
+        "created_at": 1587675703,
+        "weight": 0,
+        "compensation_amount_min_cents": null,
+        "source": "career_page",
+        "title": "Senior Designer / Creative Lead / Design Lead",
+        "work_mode": "on_site",
+        "url": "https://hire.withgoogle.com/public/jobs/telnyxcom/view/P_AAAAAACAAKcK3GYK1Y1FU9",
+        "skills": [],
+        "location_details": [
+          {
+            "name": "Chicago, IL, USA",
+            "area_type": "locality",
+            "point": "POINT (-87.6297982 41.8781136)"
+          }
+        ],
+        "compensation_offers_equity": null,
+        "compensation_currency": null,
+        "compensation_period": "period_not_defined",
+        "organization": {
+          "stage": "seed",
+          "logo_url": "https://cdn.getro.com/companies/657ad0d1-bed5-4213-87b7-e077e52bf067-1768399928",
+          "topics": [],
+          "name": "telnyx",
+          "head_count": 4,
+          "id": 2607,
+          "industry_tags": [
+            "Business/Productivity Software",
+            "Carrier Grade Voice Services",
+            "Cloud",
+            "Communications API",
+            "Communications Infrastructure",
+            "Connectivity",
+            "Conversational AI",
+            "CPaaS",
+            "Developer APIs",
+            "Education",
+            "Enterprise Software",
+            "eSIM",
+            "Hardware",
+            "Information Security",
+            "Information Technology",
+            "Internet Services",
+            "IoT",
+            "Messaging",
+            "Messaging and Telecommunications",
+            "Mobile",
+            "PaaS",
+            "Platform",
+            "Programmable Network",
+            "Security",
+            "SIP Trunking",
+            "SMS",
+            "SMS API",
+            "Software",
+            "Software Development",
+            "Storage",
+            "Storage API",
+            "Technology",
+            "Technology And Computing",
+            "Telecom",
+            "Telecommunication",
+            "Telecommunications",
+            "Telephony Service",
+            "Voice AI",
+            "VoIP"
+          ],
+          "slug": "telnyx"
+        },
+        "locations": [
+          "Chicago, IL, USA"
+        ],
+        "has_description": false,
+        "slug": "1573548-senior-designer-creative-lead-design-lead",
+        "seniority": null,
+        "id": 1573548
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": null,
+        "searchable_locations": [],
+        "created_at": 1585734744,
+        "weight": 0,
+        "compensation_amount_min_cents": null,
+        "source": "career_page",
+        "title": "Remote Marketing / Digital Media internship",
+        "work_mode": null,
+        "url": "https://objectbox.io/remote-digital-marketing-design-multimedia-internship",
+        "skills": [
+          "Social Media Marketing",
+          "Content Creation",
+          "Marketing Management",
+          "Digital Media",
+          "Analytics"
+        ],
+        "location_details": [],
+        "compensation_offers_equity": null,
+        "compensation_currency": null,
+        "compensation_period": "period_not_defined",
+        "organization": {
+          "stage": "other",
+          "logo_url": "https://cdn.getro.com/companies/af8eb02a-a81b-485d-afcb-351af036c01a-1761269606",
+          "topics": [],
+          "name": "ObjectBox",
+          "head_count": 1,
+          "id": 4120,
+          "industry_tags": [
+            "Apps",
+            "Automotive",
+            "Autonomous Vehicles",
+            "Commerce and Shopping",
+            "Consumer Electronics",
+            "Data & Analytics",
+            "Database",
+            "Database Software",
+            "Developer APIs",
+            "Developer Tools",
+            "Edge AI",
+            "Edge Computing",
+            "Embedded Software",
+            "Enterprise Software",
+            "Green Tech",
+            "Hardware",
+            "IIoT",
+            "Industrial Automation",
+            "Industrial Manufacturing",
+            "Industry 4.0",
+            "Information and Communications Technology (ICT)",
+            "Information Services",
+            "Information Technology",
+            "Information Technology",
+            "Information Technology and Services",
+            "Internet of Things",
+            "Internet Services",
+            "IoT",
+            "IT Infrastructure",
+            "IT Services and IT Consulting",
+            "Manufacturing",
+            "Mobile",
+            "Real Estate",
+            "Retail Technology",
+            "Science and Engineering",
+            "Smart Building",
+            "Smart Cities",
+            "Smart Home",
+            "Smart Mobility",
+            "Software",
+            "Software Development Applications",
+            "Sustainability",
+            "Technology And Computing",
+            "Transportation"
+          ],
+          "slug": "objectbox"
+        },
+        "locations": [],
+        "has_description": false,
+        "slug": "1467597-remote-marketing-digital-media-internship",
+        "seniority": "internship",
+        "id": 1467597
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": null,
+        "searchable_locations": [
+          "Bengaluru, Karnataka, India",
+          "Bangalore Urban, Karnataka, India",
+          "Karnataka, India",
+          "India"
+        ],
+        "created_at": 1572157857,
+        "weight": 0,
+        "compensation_amount_min_cents": null,
+        "source": "manual",
+        "title": "Software Engineer",
+        "work_mode": "on_site",
+        "url": "https://simreka.com/work-with-us/?job=10",
+        "skills": [],
+        "location_details": [
+          {
+            "name": "Bengaluru, Karnataka, India",
+            "area_type": "locality",
+            "point": "POINT (77.5945627 12.9715987)"
+          }
+        ],
+        "compensation_offers_equity": false,
+        "compensation_currency": null,
+        "compensation_period": "period_not_defined",
+        "organization": {
+          "stage": "seed",
+          "logo_url": "https://cdn.getro.com/companies/9e390858-be90-4c0c-93f6-327b28db8426-1761961426",
+          "topics": [],
+          "name": "Simreka",
+          "head_count": 2,
+          "id": 17574,
+          "industry_tags": [
+            "Software"
+          ],
+          "slug": "simreka"
+        },
+        "locations": [
+          "Bengaluru, Karnataka, India"
+        ],
+        "has_description": false,
+        "slug": "1117767-software-engineer",
+        "seniority": null,
+        "id": 1117767
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": null,
+        "searchable_locations": [
+          "Bengaluru, Karnataka, India",
+          "Bangalore Urban, Karnataka, India",
+          "Karnataka, India",
+          "India"
+        ],
+        "created_at": 1572157759,
+        "weight": 0,
+        "compensation_amount_min_cents": null,
+        "source": "manual",
+        "title": "QA Engineer",
+        "work_mode": "on_site",
+        "url": "https://simreka.com/work-with-us/?job=11",
+        "skills": [],
+        "location_details": [
+          {
+            "name": "Bengaluru, Karnataka, India",
+            "area_type": "locality",
+            "point": "POINT (77.5945627 12.9715987)"
+          }
+        ],
+        "compensation_offers_equity": false,
+        "compensation_currency": null,
+        "compensation_period": "period_not_defined",
+        "organization": {
+          "stage": "seed",
+          "logo_url": "https://cdn.getro.com/companies/9e390858-be90-4c0c-93f6-327b28db8426-1761961426",
+          "topics": [],
+          "name": "Simreka",
+          "head_count": 2,
+          "id": 17574,
+          "industry_tags": [
+            "Software"
+          ],
+          "slug": "simreka"
+        },
+        "locations": [
+          "Bengaluru, Karnataka, India"
+        ],
+        "has_description": false,
+        "slug": "1117766-qa-engineer",
+        "seniority": null,
+        "id": 1117766
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": null,
+        "searchable_locations": [],
+        "created_at": 1568036684,
+        "weight": 0,
+        "compensation_amount_min_cents": null,
+        "source": "career_page",
+        "title": "UI/UX Designer",
+        "work_mode": "on_site",
+        "url": "https://angel.co/company/storyxpress/jobs/622389-ui-ux-designer",
+        "skills": [],
+        "location_details": [],
+        "compensation_offers_equity": null,
+        "compensation_currency": null,
+        "compensation_period": "period_not_defined",
+        "organization": {
+          "stage": "other",
+          "logo_url": "https://cdn.getro.com/companies/b479d501-8a55-4282-8e56-5f5e2cb07b48-1761269609",
+          "topics": [],
+          "name": "StoryXpress",
+          "head_count": 2,
+          "id": 4188,
+          "industry_tags": [
+            "Advertising",
+            "Advertising",
+            "Analytics",
+            "Application Software",
+            "Business And Industrial",
+            "Business/Productivity Software",
+            "CMS",
+            "Commerce and Shopping",
+            "Content and Publishing",
+            "Ecommerce",
+            "E-Commerce",
+            "Hosting",
+            "Marketing",
+            "Marketing Analytics",
+            "Marketing and Advertising",
+            "Media & Entertainment",
+            "Multimedia and Design Software",
+            "Product Videos",
+            "Retail",
+            "SaaS",
+            "Sales & Marketing",
+            "Software",
+            "Software Development",
+            "Video",
+            "Video Analytics",
+            "Video Creation",
+            "Video Editing",
+            "Video Marketing"
+          ],
+          "slug": "storyxpress"
+        },
+        "locations": [],
+        "has_description": false,
+        "slug": "1012567-ui-ux-designer",
+        "seniority": null,
+        "id": 1012567
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": null,
+        "searchable_locations": [
+          "India"
+        ],
+        "created_at": 1567604638,
+        "weight": 0,
+        "compensation_amount_min_cents": null,
+        "source": "career_page",
+        "title": "Lead MERN Stack Developer",
+        "work_mode": "on_site",
+        "url": "https://angel.co/company/storyxpress/jobs/559724-lead-mern-stack-developer",
+        "skills": [],
+        "location_details": [
+          {
+            "name": "India",
+            "area_type": "country",
+            "point": "POINT (78.96288 20.593684)"
+          }
+        ],
+        "compensation_offers_equity": null,
+        "compensation_currency": null,
+        "compensation_period": "period_not_defined",
+        "organization": {
+          "stage": "other",
+          "logo_url": "https://cdn.getro.com/companies/b479d501-8a55-4282-8e56-5f5e2cb07b48-1761269609",
+          "topics": [],
+          "name": "StoryXpress",
+          "head_count": 2,
+          "id": 4188,
+          "industry_tags": [
+            "Advertising",
+            "Advertising",
+            "Analytics",
+            "Application Software",
+            "Business And Industrial",
+            "Business/Productivity Software",
+            "CMS",
+            "Commerce and Shopping",
+            "Content and Publishing",
+            "Ecommerce",
+            "E-Commerce",
+            "Hosting",
+            "Marketing",
+            "Marketing Analytics",
+            "Marketing and Advertising",
+            "Media & Entertainment",
+            "Multimedia and Design Software",
+            "Product Videos",
+            "Retail",
+            "SaaS",
+            "Sales & Marketing",
+            "Software",
+            "Software Development",
+            "Video",
+            "Video Analytics",
+            "Video Creation",
+            "Video Editing",
+            "Video Marketing"
+          ],
+          "slug": "storyxpress"
+        },
+        "locations": [
+          "India"
+        ],
+        "has_description": false,
+        "slug": "998277-lead-mern-stack-developer",
+        "seniority": null,
+        "id": 998277
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": null,
+        "searchable_locations": [
+          "Gurugram, Haryana, India",
+          "Haryana, India",
+          "India"
+        ],
+        "created_at": 1567604637,
+        "weight": 0,
+        "compensation_amount_min_cents": null,
+        "source": "career_page",
+        "title": "Backend Developer",
+        "work_mode": "on_site",
+        "url": "https://angel.co/company/storyxpress/jobs/503625-backend-developer",
+        "skills": [],
+        "location_details": [
+          {
+            "name": "Gurugram, Haryana, India",
+            "area_type": "locality",
+            "point": "POINT (77.0266383 28.4594965)"
+          }
+        ],
+        "compensation_offers_equity": null,
+        "compensation_currency": null,
+        "compensation_period": "period_not_defined",
+        "organization": {
+          "stage": "other",
+          "logo_url": "https://cdn.getro.com/companies/b479d501-8a55-4282-8e56-5f5e2cb07b48-1761269609",
+          "topics": [],
+          "name": "StoryXpress",
+          "head_count": 2,
+          "id": 4188,
+          "industry_tags": [
+            "Advertising",
+            "Advertising",
+            "Analytics",
+            "Application Software",
+            "Business And Industrial",
+            "Business/Productivity Software",
+            "CMS",
+            "Commerce and Shopping",
+            "Content and Publishing",
+            "Ecommerce",
+            "E-Commerce",
+            "Hosting",
+            "Marketing",
+            "Marketing Analytics",
+            "Marketing and Advertising",
+            "Media & Entertainment",
+            "Multimedia and Design Software",
+            "Product Videos",
+            "Retail",
+            "SaaS",
+            "Sales & Marketing",
+            "Software",
+            "Software Development",
+            "Video",
+            "Video Analytics",
+            "Video Creation",
+            "Video Editing",
+            "Video Marketing"
+          ],
+          "slug": "storyxpress"
+        },
+        "locations": [
+          "Gurugram, Haryana, India"
+        ],
+        "has_description": false,
+        "slug": "998276-backend-developer",
+        "seniority": null,
+        "id": 998276
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": null,
+        "searchable_locations": [
+          "Gurugram, Haryana, India",
+          "Haryana, India",
+          "India"
+        ],
+        "created_at": 1567604634,
+        "weight": 0,
+        "compensation_amount_min_cents": null,
+        "source": "career_page",
+        "title": "Sales Development Manager",
+        "work_mode": "on_site",
+        "url": "https://angel.co/company/storyxpress/jobs/576818-sales-development-manager-inside-saas-product-sales",
+        "skills": [],
+        "location_details": [
+          {
+            "name": "Gurugram, Haryana, India",
+            "area_type": "locality",
+            "point": "POINT (77.0266383 28.4594965)"
+          }
+        ],
+        "compensation_offers_equity": null,
+        "compensation_currency": null,
+        "compensation_period": "period_not_defined",
+        "organization": {
+          "stage": "other",
+          "logo_url": "https://cdn.getro.com/companies/b479d501-8a55-4282-8e56-5f5e2cb07b48-1761269609",
+          "topics": [],
+          "name": "StoryXpress",
+          "head_count": 2,
+          "id": 4188,
+          "industry_tags": [
+            "Advertising",
+            "Advertising",
+            "Analytics",
+            "Application Software",
+            "Business And Industrial",
+            "Business/Productivity Software",
+            "CMS",
+            "Commerce and Shopping",
+            "Content and Publishing",
+            "Ecommerce",
+            "E-Commerce",
+            "Hosting",
+            "Marketing",
+            "Marketing Analytics",
+            "Marketing and Advertising",
+            "Media & Entertainment",
+            "Multimedia and Design Software",
+            "Product Videos",
+            "Retail",
+            "SaaS",
+            "Sales & Marketing",
+            "Software",
+            "Software Development",
+            "Video",
+            "Video Analytics",
+            "Video Creation",
+            "Video Editing",
+            "Video Marketing"
+          ],
+          "slug": "storyxpress"
+        },
+        "locations": [
+          "Gurugram, Haryana, India"
+        ],
+        "has_description": false,
+        "slug": "998272-sales-development-manager",
+        "seniority": null,
+        "id": 998272
+      },
+      {
+        "featured": false,
+        "compensation_amount_max_cents": 6500,
+        "searchable_locations": [
+          "Seattle, WA, USA",
+          "King County, WA, USA",
+          "Washington, USA",
+          "United States",
+          "North America"
+        ],
+        "created_at": 1526845496,
+        "weight": 0,
+        "compensation_amount_min_cents": 3500,
+        "source": "career_page",
+        "title": "Designer (freelance)",
+        "work_mode": "on_site",
+        "url": "https://lightboard.io/jobs/designer-remote",
+        "skills": [
+          "Design",
+          "Time Management",
+          "Adobe Photoshop",
+          "Branding",
+          "Digital Design",
+          "Web Development",
+          "WordPress"
+        ],
+        "location_details": [
+          {
+            "name": "Seattle, WA, USA",
+            "area_type": "locality",
+            "point": "POINT (-122.3320708 47.6062095)"
+          }
+        ],
+        "compensation_offers_equity": false,
+        "compensation_currency": "USD",
+        "compensation_period": "hour",
+        "organization": {
+          "stage": "seed",
+          "logo_url": "https://cdn.getro.com/companies/8f9cc0e7-0656-4ef3-a516-1b1f1b45ef5e-1761269601",
+          "topics": [],
+          "name": "Lightboard",
+          "head_count": 2,
+          "id": 4085,
+          "industry_tags": [
+            "Advertising",
+            "Marketing and Advertising"
+          ],
+          "slug": "lightboarding-com"
+        },
+        "locations": [
+          "Seattle, WA, USA"
+        ],
+        "has_description": true,
+        "slug": "408142-designer-freelance",
+        "seniority": null,
+        "id": 408142
+      }
+    ],
+    "count": 8118
+  }
+}
